@@ -3,7 +3,7 @@ Team 10
 - Sebastian Pedraza - js.pedrazap1@uniandes.edu.co - link
 - Cristian Caro - c.caro@uniandes.edu.co - link
 - Juan Pablo Junco - jp.junco@uniandes.edu.co - link 
-- Paola C - p.campino@uniandes.edu.co - link 
+- Paola Campiño - p.campino@uniandes.edu.co - link 
 - Juan - j.charryg@uniandes.edu.co - link 
 - Alessandro - - Link
 
