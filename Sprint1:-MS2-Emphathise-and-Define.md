@@ -1,0 +1,28 @@
+
+## 2. Interview estructure:
+
+- ### **recycling points in Bogotá**
+- ### **Clothes in Bogotá**
+- ### **Sustainable transportation on a university campus**
+- ### **university gastronomic offer**
+  - [Interview Structure Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EUUoRgVgIYZMqYwkdbQuw_QBAdl_2bIJYc5VYvM0nYzZRg?e=nTef9g)
+
+
+## 3. Interviews summary and Audio:
+
+- ### **recycling points in Bogotá**
+- ### **Clothes in Bogotá**
+- ### **Sustainable transportation on a university campus**
+- ### **university gastronomic offer**
+  - [Interview transcript Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ER_e_4tDRlNFuHin3N6mDXEBVxc7VAfTGOre0RKbkXBNhg?e=GbhNqT)
+  - [Interview Audio Paola Campiño](https://uniandes-my.sharepoint.com/:u:/g/personal/p_campino_uniandes_edu_co/EQFF3lgfx4xIn7N1ZjtGU1sBRHzu6xoou2o3kkDhEwNdCA?e=TtCVGt&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+  - [Interview Summary Paola Campiño](https://uniandes-my.sharepoint.com/:v:/g/personal/p_campino_uniandes_edu_co/EThm9LmdUMJNqyMSntCiy_0Bb163J2Kk-ICgFEJyZJrhEg?e=d2a6qx&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+## 4. "What", "How", "Why" methodology:
+
+- ### **recycling points in Bogotá**
+- ### **Clothes in Bogotá**
+- ### **Sustainable transportation on a university campus**
+- ### **university gastronomic offer**
+  - ["What", "How", "Why" methodology Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ETLrjetcGZ5EuKywtFpcJiEB4AGrFIMs9wRF9EWDFCHrnQ?e=JN4LxD)
+## 5. Journey maps:
