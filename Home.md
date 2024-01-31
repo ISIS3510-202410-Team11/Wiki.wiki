@@ -13,7 +13,7 @@ Team 10
 
 0. [Contract](Contract)
 1. [Sprint 1](Sprint1)
-    * [MS1](Sprint1/MS1)
-    * [MS2](Sprint1/MS2)
+    * [MS1](https://github.com/ISIS3510-20241-Team10/Wiki/wiki/Sprint1:-MS1)
+    * [MS2](https://github.com/ISIS3510-20241-Team10/Wiki/wiki/Sprint1:-MS2)
     * [MS3](Sprint1/MS3)
     * [MS4](Sprint1/MS4)
