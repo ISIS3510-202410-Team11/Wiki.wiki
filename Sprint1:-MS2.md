@@ -10,7 +10,7 @@ explore different methods and models for analysing the context of a problem and 
  - University gastronomic offer
 
 ## Table of Contents:
-### - [Empathise and define](https://gitlab.com/isis3510_202410_team101/wiki/-/wikis/Sprint1/MS2/Empathise-and-define):
+### - [Empathise and define](https://github.com/ISIS3510-20241-Team10/Wiki/wiki/Sprint1:-MS2-Emphathise-and-Define):
 Here you can find the deliverables for the interviews and the analysis. The design Thinking **empathise** and **define** steps.
 Contains MS2-Activity description **points 2-5**.
 
