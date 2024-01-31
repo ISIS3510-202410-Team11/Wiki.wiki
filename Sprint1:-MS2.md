@@ -14,5 +14,5 @@ explore different methods and models for analysing the context of a problem and 
 Here you can find the deliverables for the interviews and the analysis. The design Thinking **empathise** and **define** steps.
 Contains MS2-Activity description **points 2-5**.
 
-### - [Ideate and Prototype](https://gitlab.com/isis3510_202410_team101/wiki/-/wikis/Sprint1/MS2/Ideate-and-Prototype):
+### - [Ideate and Prototype](https://github.com/ISIS3510-20241-Team10/Wiki/wiki/Sprint1:-MS2-Ideate-and-Prototype):
 Here you can find the deliverables for the brainstorming. The design Thinking **Prototype** step. Contains MS2-Activity description **points 6-7**. 
