@@ -1,20 +1,19 @@
-## Objective:
-explore different methods and models for analysing the context of a problem and describing potential solutions.
+Team 10
 
+- Sebastian Pedraza - js.pedrazap1@uniandes.edu.co - link
+- Cristian Caro - c.caro@uniandes.edu.co - link
+- Juan Pablo Junco - jp.junco@uniandes.edu.co - link 
+- Paola C - p.campino@uniandes.edu.co - link 
+- Juan - j.charryg@uniandes.edu.co - link 
+- Alessandro - - Link
 
+---
 
-### 1. list (of 4) problems that where selected in O1:
- - recycling points in Bogotá
- - Clothes in Bogotá
- - ⁠Sustainable transportation on a university campus
- - University gastronomic offer
+**Table of content**
 
-## Table of Contents:
-### - [Empathise and define](https://gitlab.com/isis3510_202410_team101/wiki/-/wikis/Sprint1/MS2/Empathise-and-define):
-Here you can find the deliverables for the interviews and the analysis. The design Thinking **empathise** and **define** steps.
-Contains MS2-Activity description **points 2-5**.
-
-### - [Ideate and Prototype](https://gitlab.com/isis3510_202410_team101/wiki/-/wikis/Sprint1/MS2/Ideate-and-Prototype):
-Here you can find the deliverables for the brainstorming. The design Thinking **Prototype** step. Contains MS2-Activity description **points 6-7**. 
-
-
+0. [Contract](Contract)
+1. [Sprint 1](Sprint1)
+    * [MS1](Sprint1/MS1)
+    * [MS2](Sprint1/MS2)
+    * [MS3](Sprint1/MS3)
+    * [MS4](Sprint1/MS4)
