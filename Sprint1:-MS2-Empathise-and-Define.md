@@ -13,6 +13,8 @@
 ## 3. Interviews summary and Audio:
 
 - ### **recycling points in Bogotá**
+  - [Interview Transcript Cristian Caro](https://uniandes-my.sharepoint.com/:w:/g/personal/c_caro_uniandes_edu_co/Ed9qucm4v5ZBgew2jG5lNMYBskwXfkx4ecJjK8iQq11XGg?e=g85Rzp)
+  - [Interview Audio Cristian Caro](https://uniandes-my.sharepoint.com/:v:/g/personal/c_caro_uniandes_edu_co/EWcr6UhFeU1Mv8c7mC7ITOABzMOvKDoit6KA3VyVibGH6w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hi0JXq)
 - ### **Clothes in Bogotá**
 - ### **Sustainable transportation on a university campus**
 - ### **university gastronomic offer**
