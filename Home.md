@@ -5,7 +5,7 @@ Team 10
 - Juan Pablo Junco - jp.junco@uniandes.edu.co - link 
 - Paola Campiño - p.campino@uniandes.edu.co - link 
 - Juan - j.charryg@uniandes.edu.co - link 
-- Alessandro - - Link
+- Alessandro - g.metzger@uniandes.edu.co - Link
 
 ---
 
