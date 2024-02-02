@@ -52,6 +52,8 @@
 
 - ### **recycling points in Bogotá**
 - ### **Clothes in Bogotá**
+  - ["What", "How", "Why" methodology Pablo Junco](https://github.com/ISIS3510-20241-Team10/Wiki/files/14142845/What.How.Why.methodology.pdf)
+
 - ### **Sustainable transportation on a university campus**
   - ["What", "How", "Why" methodology Gastón Metzger](https://uniandes-my.sharepoint.com/:w:/r/personal/g_metzger_uniandes_edu_co/Documents/MS2_g.metzger_InterviewQuestions.docx?d=w7d3777c292024310abce071fcba7b8c7&csf=1&web=1&e=MA3etC)
 - ### **university gastronomic offer**
