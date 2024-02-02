@@ -13,3 +13,5 @@ During C2, we discussed the issues related to each problem, then we proposed dif
 
 
 ## 7. Video solution:
+
+[video](https://youtu.be/qDktEcRUKPE)
