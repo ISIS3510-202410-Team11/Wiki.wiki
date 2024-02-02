@@ -6,6 +6,7 @@
 - ### **Clothes in Bogotá**
   - [Interview Structure Clothes](https://uniandes-my.sharepoint.com/:w:/g/personal/c_caro_uniandes_edu_co/EdV0iT-s3UFMg0ffGuyniWEBL0N055hC3X1gZMC2_kl9mg?e=AI7sNh)
 - ### **Sustainable transportation on a university campus**
+- [Interview Structure Juan Charry](https://uniandes-my.sharepoint.com/:w:/g/personal/j_charryg_uniandes_edu_co/ES9SnooeRNRDnWY5017VrVUBuXHc5t5COVkdqy5xhNofZg?e=WvGgZV)
   - [Interview Structure Gastón Metzger ](https://uniandes-my.sharepoint.com/personal/g_metzger_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={7d3777c2-9202-4310-abce-071fcba7b8c7}&action=edit)
 - ### **university gastronomic offer**
   - [Interview Structure Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EUUoRgVgIYZMqYwkdbQuw_QBAdl_2bIJYc5VYvM0nYzZRg?e=nTef9g)
@@ -18,6 +19,8 @@
   - [Interview Audio Cristian Caro](https://uniandes-my.sharepoint.com/:v:/g/personal/c_caro_uniandes_edu_co/EWcr6UhFeU1Mv8c7mC7ITOABzMOvKDoit6KA3VyVibGH6w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hi0JXq)
 - ### **Clothes in Bogotá**
 - ### **Sustainable transportation on a university campus**
+  - [Interview Transcript Juan Charry](https://uniandes-my.sharepoint.com/:w:/g/personal/j_charryg_uniandes_edu_co/ERFdRXMe8EtEvKmpfVJfSSoB6wDoYbxTg_6Jw7vr17Z8Dw?e=MXhyH3)
+  - [Interview Audio Juan Charry](https://uniandes-my.sharepoint.com/:u:/g/personal/j_charryg_uniandes_edu_co/ERdHhID9gcRIssiu-f1ywBoBE9EGocdbidd_WW04SbJUrw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8W1Xy6)
   - [Interview Transcript Gastón Metzger](https://uniandes-my.sharepoint.com/personal/g_metzger_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={02af1c33-efaf-409e-abc2-d20f46393323}&action=edit)
   - [Interview Audio Gastón Metzger](https://uniandes-my.sharepoint.com/personal/g_metzger_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fg%5Fmetzger%5Funiandes%5Fedu%5Fco%2FDocuments%2FSM2%5Fg%2Emetzger%5Finterview%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 - ### **university gastronomic offer**
