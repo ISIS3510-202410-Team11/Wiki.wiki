@@ -16,11 +16,21 @@
 
 - ### **recycling points in Bogotá**
   - [Interview Transcript Cristian Caro](https://uniandes-my.sharepoint.com/:w:/g/personal/c_caro_uniandes_edu_co/Ed9qucm4v5ZBgew2jG5lNMYBskwXfkx4ecJjK8iQq11XGg?e=g85Rzp)
+
   - [Interview Audio Cristian Caro](https://uniandes-my.sharepoint.com/:v:/g/personal/c_caro_uniandes_edu_co/EWcr6UhFeU1Mv8c7mC7ITOABzMOvKDoit6KA3VyVibGH6w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hi0JXq)
+
   - [Interview Audio Juan Pedraza](https://uniandes-my.sharepoint.com/personal/js_pedrazap1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjs%5Fpedrazap1%5Funiandes%5Fedu%5Fco%2FDocuments%2FEntrevista%20Juan%20Sebastian%20Pedraza%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
+
   - [Interview Transcript Juan Pedraza](https://github.com/ISIS3510-20241-Team10/Wiki/files/14139806/Transcripcion.docx)
 
+
+
 - ### **Clothes in Bogotá**
+
+
+
+
+
 
 - ### **Sustainable transportation on a university campus**
   - [Interview Transcript Juan Charry](https://uniandes-my.sharepoint.com/:w:/g/personal/j_charryg_uniandes_edu_co/ERFdRXMe8EtEvKmpfVJfSSoB6wDoYbxTg_6Jw7vr17Z8Dw?e=MXhyH3)
