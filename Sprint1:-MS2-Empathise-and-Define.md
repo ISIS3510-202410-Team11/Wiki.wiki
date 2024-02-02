@@ -7,7 +7,7 @@
   - [Interview Structure Clothes](https://uniandes-my.sharepoint.com/:w:/g/personal/c_caro_uniandes_edu_co/EdV0iT-s3UFMg0ffGuyniWEBL0N055hC3X1gZMC2_kl9mg?e=AI7sNh)
 - ### **Sustainable transportation on a university campus**
 - [Interview Structure Juan Charry](https://uniandes-my.sharepoint.com/:w:/g/personal/j_charryg_uniandes_edu_co/ES9SnooeRNRDnWY5017VrVUBuXHc5t5COVkdqy5xhNofZg?e=WvGgZV)
-  - [Interview Structure Gastón Metzger ](https://uniandes-my.sharepoint.com/personal/g_metzger_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={7d3777c2-9202-4310-abce-071fcba7b8c7}&action=edit)
+  - [Interview Structure Gastón Metzger ](https://uniandes-my.sharepoint.com/:w:/r/personal/g_metzger_uniandes_edu_co/Documents/MS2_g.metzger_InterviewQuestions.docx?d=w7d3777c292024310abce071fcba7b8c7&csf=1&web=1&e=MA3etC)
 - ### **university gastronomic offer**
   - [Interview Structure Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EUUoRgVgIYZMqYwkdbQuw_QBAdl_2bIJYc5VYvM0nYzZRg?e=nTef9g)
 
@@ -26,7 +26,7 @@
   - [Interview Transcript Juan Charry](https://uniandes-my.sharepoint.com/:w:/g/personal/j_charryg_uniandes_edu_co/ERFdRXMe8EtEvKmpfVJfSSoB6wDoYbxTg_6Jw7vr17Z8Dw?e=MXhyH3)
   - [Interview Audio Juan Charry](https://uniandes-my.sharepoint.com/:u:/g/personal/j_charryg_uniandes_edu_co/ERdHhID9gcRIssiu-f1ywBoBE9EGocdbidd_WW04SbJUrw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8W1Xy6)
   - [Interview Transcript Gastón Metzger](https://uniandes-my.sharepoint.com/:w:/g/personal/g_metzger_uniandes_edu_co/ETMcrwKv755Aq8LSD0Y5MyMBN6cEVJVtC7QOA9IKE2nIMQ?e=ecAHWx)
-  - [Interview Audio Gastón Metzger](https://uniandes-my.sharepoint.com/personal/g_metzger_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fg%5Fmetzger%5Funiandes%5Fedu%5Fco%2FDocuments%2FSM2%5Fg%2Emetzger%5Finterview%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
+  - [Interview Audio Gastón Metzger](https://uniandes-my.sharepoint.com/:w:/r/personal/g_metzger_uniandes_edu_co/Documents/MS2_g.metzger_InterviewQuestions.docx?d=w7d3777c292024310abce071fcba7b8c7&csf=1&web=1&e=MA3etC)
 - ### **university gastronomic offer**
   - [Interview transcript Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ER_e_4tDRlNFuHin3N6mDXEBVxc7VAfTGOre0RKbkXBNhg?e=GbhNqT)
   - [Interview Audio Paola Campiño](https://uniandes-my.sharepoint.com/:u:/g/personal/p_campino_uniandes_edu_co/EQFF3lgfx4xIn7N1ZjtGU1sBRHzu6xoou2o3kkDhEwNdCA?e=TtCVGt&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
@@ -37,7 +37,7 @@
 - ### **recycling points in Bogotá**
 - ### **Clothes in Bogotá**
 - ### **Sustainable transportation on a university campus**
-  - ["What", "How", "Why" methodology Gastón Metzger](https://uniandes-my.sharepoint.com/personal/g_metzger_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={ee014cb2-01e8-41b9-aadd-6ac5f5688728}&action=edit)
+  - ["What", "How", "Why" methodology Gastón Metzger](https://uniandes-my.sharepoint.com/:w:/r/personal/g_metzger_uniandes_edu_co/Documents/MS2_g.metzger_InterviewQuestions.docx?d=w7d3777c292024310abce071fcba7b8c7&csf=1&web=1&e=MA3etC)
 - ### **university gastronomic offer**
   - ["What", "How", "Why" methodology Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ETLrjetcGZ5EuKywtFpcJiEB4AGrFIMs9wRF9EWDFCHrnQ?e=JN4LxD)
 ## 5. Journey maps:
