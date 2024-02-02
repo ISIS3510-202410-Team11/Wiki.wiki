@@ -28,9 +28,8 @@
 - ### **Clothes in Bogotá**
 
   - [Interview Audio Pablo Junco](https://drive.google.com/file/d/1mDTMHJPGK4VTybHL-ittssgGm1Ezp0be/view?usp=sharing)
-  - [Interview Transcript Pablo Junco](
-[InterviewTranscript.pdf](https://github.com/ISIS3510-20241-Team10/Wiki/files/14142252/InterviewTranscript.pdf)
-)
+  - [Interview Transcript Pablo Junco](https://github.com/ISIS3510-20241-Team10/Wiki/files/14142252/InterviewTranscript.pdf)
+
 
 
 
