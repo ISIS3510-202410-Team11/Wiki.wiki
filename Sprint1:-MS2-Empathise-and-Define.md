@@ -27,8 +27,8 @@
 
 - ### **Clothes in Bogotá**
 
-
-
+  -   - [Interview Audio Pablo Junco](https://drive.google.com/file/d/1mDTMHJPGK4VTybHL-ittssgGm1Ezp0be/view?usp=sharing)
+  - [Interview Transcript Pablo Junco](https://uniandes-my.sharepoint.com/:w:/g/personal/jp_junco_uniandes_edu_co/ET0TKKBJXN1Hi2PR8GMZU78BoroOoTg43Kue3q0I3LXymA?e=OLTQRc)
 
 
 
