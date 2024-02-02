@@ -25,7 +25,7 @@
 - ### **Sustainable transportation on a university campus**
   - [Interview Transcript Juan Charry](https://uniandes-my.sharepoint.com/:w:/g/personal/j_charryg_uniandes_edu_co/ERFdRXMe8EtEvKmpfVJfSSoB6wDoYbxTg_6Jw7vr17Z8Dw?e=MXhyH3)
   - [Interview Audio Juan Charry](https://uniandes-my.sharepoint.com/:u:/g/personal/j_charryg_uniandes_edu_co/ERdHhID9gcRIssiu-f1ywBoBE9EGocdbidd_WW04SbJUrw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8W1Xy6)
-  - [Interview Transcript Gastón Metzger](https://uniandes-my.sharepoint.com/personal/g_metzger_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={02af1c33-efaf-409e-abc2-d20f46393323}&action=edit)
+  - [Interview Transcript Gastón Metzger](https://uniandes-my.sharepoint.com/:w:/g/personal/g_metzger_uniandes_edu_co/ETMcrwKv755Aq8LSD0Y5MyMBN6cEVJVtC7QOA9IKE2nIMQ?e=ecAHWx)
   - [Interview Audio Gastón Metzger](https://uniandes-my.sharepoint.com/personal/g_metzger_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fg%5Fmetzger%5Funiandes%5Fedu%5Fco%2FDocuments%2FSM2%5Fg%2Emetzger%5Finterview%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 - ### **university gastronomic offer**
   - [Interview transcript Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ER_e_4tDRlNFuHin3N6mDXEBVxc7VAfTGOre0RKbkXBNhg?e=GbhNqT)
