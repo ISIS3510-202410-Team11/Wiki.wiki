@@ -53,7 +53,8 @@
 - ### **recycling points in Bogotá**
   - ["What", "How", "Why" methodology Sebastian Pedraza](https://github.com/ISIS3510-20241-Team10/Wiki/files/14143307/What.How.Why.methodology.pdf)
 - ### **Clothes in Bogotá**
-  - ["What", "How", "Why" methodology Pablo Junco](https://github.com/ISIS3510-20241-Team10/Wiki/files/14146492/What.How.Why.methodology.pdf)
+  - ["What", "How", "Why" methodology Pablo Junco](https://github.com/ISIS3510-20241-Team10/Wiki/files/14146581/What.How.Why.methodology.1.pdf)
+
 
 
 - ### **Sustainable transportation on a university campus**
