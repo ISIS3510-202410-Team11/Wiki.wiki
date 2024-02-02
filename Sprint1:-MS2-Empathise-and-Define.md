@@ -57,6 +57,7 @@
 
 - ### **Sustainable transportation on a university campus**
   - ["What", "How", "Why" methodology Gastón Metzger](https://uniandes-my.sharepoint.com/:w:/r/personal/g_metzger_uniandes_edu_co/Documents/MS2_g.metzger_InterviewQuestions.docx?d=w7d3777c292024310abce071fcba7b8c7&csf=1&web=1&e=MA3etC)
+  - ["What", "How", "Why" methodology Juan Charry](https://uniandes-my.sharepoint.com/:w:/g/personal/j_charryg_uniandes_edu_co/EcYDxHvT9hBEt41hCbAdL74BBNJwXjtCXVtH257A-NAjFg?e=Qasmbt)
 - ### **university gastronomic offer**
   - ["What", "How", "Why" methodology Paola Campiño ](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ETLrjetcGZ5EuKywtFpcJiEB4AGrFIMs9wRF9EWDFCHrnQ?e=JN4LxD)
 ## 5. Journey maps:
