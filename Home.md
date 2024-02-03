@@ -1,15 +1,17 @@
-Team 10
+# Team 11
 
+## Subgrupo 1:
 - Sebastian Pedraza - js.pedrazap1@uniandes.edu.co - link
 - Cristian Caro - c.caro@uniandes.edu.co - link
 - Juan Pablo Junco - jp.junco@uniandes.edu.co - link 
+
+## Subgrupo 2:
 - Paola Campiño - p.campino@uniandes.edu.co - link 
 - Juan - j.charryg@uniandes.edu.co - link 
 - Alessandro - g.metzger@uniandes.edu.co - Link
 
----
 
-**Table of content**
+## **Table of content**
 
 0. [Contract](Contract)
 1. [Sprint 1](Sprint1)
