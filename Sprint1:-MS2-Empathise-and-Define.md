@@ -27,6 +27,8 @@
   - [Interview Audio Juan Pedraza](https://uniandes-my.sharepoint.com/:v:/g/personal/js_pedrazap1_uniandes_edu_co/ER5_L3g4OWZBhYjHlScJN60BCVOVPdOqrvXxxA7IBMRIsg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=I6Gc1g)
 
   - [Interview Transcript Juan Pedraza](https://github.com/ISIS3510-20241-Team10/Wiki/files/14139806/Transcripcion.docx)
+  - [English Interview Transcript Juan Pedraza](https://github.com/ISIS3510-20241-Team10/Wiki/files/14149046/Transcripcion.Ingles.docx)
+
   - [Interview summary Audio  Juan Pedraza](https://uniandes-my.sharepoint.com/:u:/g/personal/js_pedrazap1_uniandes_edu_co/EWpoV7l3ABlDmxc-fPfFZUABipvb2Yi7AuqzEs9YrJprgw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=AT9wAD)
 
 
