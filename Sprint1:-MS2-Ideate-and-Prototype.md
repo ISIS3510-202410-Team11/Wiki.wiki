@@ -17,12 +17,14 @@ We discussed the different issues and propose different ideas that can be seen i
 
 ### Brainstorming Sustainable transportation on a university campus:
 
-During the Sustainable transportation, after empathizing and understanding the perspective of drivers and passengers, we found there were 4 main issues to discuss:
+During the Sustainable transportation, after empathizing and understanding the perspective of drivers and passengers, we found there were 6 main issues to discuss:
 
 1. User authentication for a safe rideshare agreement. 
 2. Chaos in the WhatsApp groups. 
 3. Unreliable payment process.
 4. Abuse of arbitrary passenger selection by the drivers.
+5. No feedback for passengers or drivers.
+6. No passenger tradability for the driver, making it impossible to identify passengers that did not paid previously.
 
 Using a brainstorm process, (where no ideas were discarded or mocked) we came up with the following ideas.
 
