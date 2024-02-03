@@ -17,11 +17,13 @@ We discussed the different issues and propose different ideas that can be seen i
 
 ### Brainstorming Sustainable transportation on a university campus:
 
-During the Sustainable transportation on a university campus there were 3 main issues to discuss:
+During the Sustainable transportation, after empathizing and understanding the perspective of drivers and passengers, we found there were 3 main issues to discuss:
 
+1. User authentication for a safe rideshare agreement. 
+2. Chaos in the WhatsApp groups. 
+3. Lack of incentives/motivation to recycle.
 
-
-We discussed the different issues and propose different ideas that can be seen in the following image.
+Using a brainstorm process, (where no ideas were discarded or mocked) we came up with the following ideas.
 
 ![IMG_2582](https://github.com/ISIS3510-20241-Team10/Wiki/assets/78177442/72fdcc64-90d7-44f9-b16f-7bc1995330a8)
 
