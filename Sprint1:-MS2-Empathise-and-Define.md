@@ -24,7 +24,7 @@
 
   - [Interview Audio Cristian Caro](https://uniandes-my.sharepoint.com/:v:/g/personal/c_caro_uniandes_edu_co/EWcr6UhFeU1Mv8c7mC7ITOABzMOvKDoit6KA3VyVibGH6w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hi0JXq)
 
-  - [Interview Audio Juan Pedraza](https://uniandes-my.sharepoint.com/personal/js_pedrazap1_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjs%5Fpedrazap1%5Funiandes%5Fedu%5Fco%2FDocuments%2FEntrevista%20Juan%20Sebastian%20Pedraza%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
+  - [Interview Audio Juan Pedraza](https://uniandes-my.sharepoint.com/:v:/g/personal/js_pedrazap1_uniandes_edu_co/ER5_L3g4OWZBhYjHlScJN60BCVOVPdOqrvXxxA7IBMRIsg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=I6Gc1g)
 
   - [Interview Transcript Juan Pedraza](https://github.com/ISIS3510-20241-Team10/Wiki/files/14139806/Transcripcion.docx)
 
