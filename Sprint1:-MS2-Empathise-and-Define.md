@@ -56,6 +56,7 @@
 ## 4. "What", "How", "Why" methodology:
 
 - ### **recycling points in Bogotá**
+  - ["What", "How", "Why" methodology Cristian Caro](https://uniandes-my.sharepoint.com/:w:/g/personal/c_caro_uniandes_edu_co/EXOLoKwONvJBpyXQMqSZwAkBqaiEaDeWmxgg1mx7RBSr2w?e=A7lvKA)
   - ["What", "How", "Why" methodology Sebastian Pedraza](https://github.com/ISIS3510-20241-Team10/Wiki/files/14148712/Method_1_What_How_Why_Who.1.docx)
 
 - ### **Clothes in Bogotá**
