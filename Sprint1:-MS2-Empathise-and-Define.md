@@ -66,4 +66,10 @@
 
 
 - ### **Sustainable transportation on a university campus**
-  - [Customer Journey Map: ⁠Sustainable Transportation on a university campus User ](https://www.canva.com/design/DAF7hST4iho/VIfzdMpqELoo481Pyfa2fg/edit?utm_content=DAF7hST4iho&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+1. Customer Journey Map: ⁠Sustainable Transportation on a university campus wheels user
+2. Customer Journey Map: ⁠Sustainable Transportation on a university campus Driver 
+3. Customer Journey Map: ⁠Recycling problems 
+
+link to all journey maps in [here](https://www.canva.com/design/DAF7hST4iho/VIfzdMpqELoo481Pyfa2fg/edit?utm_content=DAF7hST4iho&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
