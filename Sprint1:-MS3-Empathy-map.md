@@ -1,0 +1,1 @@
+- [Empathy map Paola Campiño](https://app.mural.co/t/emp8960/m/emp8960/1707235555788/0d1ba0f1db269b9f0bf182c3c3f08f7c44f46529?sender=ufc3f32eefb165b9000005183)
