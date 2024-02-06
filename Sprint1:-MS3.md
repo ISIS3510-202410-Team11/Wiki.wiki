@@ -11,7 +11,7 @@
 2. ### [Problem descriptions and the decision]()
     MS3-Activity **point 2**.
 
-3. ### [Empathy maps](/Sprint1:-MS3-Empathy-map)
+3. ### [Empathy maps](https://github.com/ISIS3510-202410-Team11/Wiki/wiki/Sprint1:-MS3-Empathy-map)
     MS3-Activity **point 3**.
 
 4. ### [Personas]()
