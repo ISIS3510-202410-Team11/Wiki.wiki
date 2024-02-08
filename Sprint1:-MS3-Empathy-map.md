@@ -1,3 +1,0 @@
-- [Empathy map Paola Campiño](https://app.mural.co/t/emp8960/m/emp8960/1707235555788/0d1ba0f1db269b9f0bf182c3c3f08f7c44f46529?sender=ufc3f32eefb165b9000005183)
-- [Empathy map Pablo Junco](https://www.canva.com/design/DAF8E2UajBs/Fbryau1asye-_IVPImESWQ/edit?utm_content=DAF8E2UajBs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- [Empathy map Cristian Caro & Sebatian Pedraza](https://www.canva.com/design/DAF8EztB9Zk/pcTOFUH5N1epoZmkfs1GWg/edit?utm_content=DAF8EztB9Zk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
