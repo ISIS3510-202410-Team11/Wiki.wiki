@@ -10,7 +10,7 @@
 1. ### Brainstorming process
 After the previous brainstorming that you can find [here](https://github.com/ISIS3510-202410-Team11/Wiki/wiki/Sprint1:-MS2-Ideate-and-Prototype#brainstorming-sustainable-transportation-on-a-university-campus), we have have decided to focus on the Sustainable transportation on a university campus problem.
 
-After reviewing the idea, some thing have changed, in relation to the main issues :
+After reviewing the idea, some things have been added, in relation to the main issues to review:
 
 1. User authentication for a safe rideshare agreement in Wheels.
 2. Chaos in the WhatsApp groups for in Wheels.
@@ -21,7 +21,7 @@ After reviewing the idea, some thing have changed, in relation to the main issue
 7. Options like didi/uber and other apps are pricey.
 
 
-with the new brainstorming we have change a little the possible solutions.
+with the new brainstorming we have added new possible solutions.
 
 
 **Solutions categorized in "The Rational Choice we have":**
@@ -57,7 +57,7 @@ with the new brainstorming we have change a little the possible solutions.
 - [Empathy map Cristian Caro & Sebatian Pedraza](https://www.canva.com/design/DAF8EztB9Zk/pcTOFUH5N1epoZmkfs1GWg/edit?utm_content=DAF8EztB9Zk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 4. ### Personas
- - [Personas **No** usuario de wheels](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
+ - [Personas: Current **Not** wheels users](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
 
 5. ### [Solution description]()
     MS3-Activity **point 5**.
