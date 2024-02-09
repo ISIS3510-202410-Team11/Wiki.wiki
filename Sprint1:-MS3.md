@@ -61,7 +61,7 @@
 - [Empathy map Alessandro Metzger](https://uniandes-my.sharepoint.com/:p:/g/personal/g_metzger_uniandes_edu_co/EZZZorcqg1BFsuLSMl-YjWwBNtIY2qAC3vP-VaUDeE7Ivg?e=tFo7CL)
 
 4. ### Personas
- - [Personas: Transmilenio User that does **not** uses Wheels](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
+ - [Personas: Transmilenio User that does **not** use Wheels](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
 
 5. ### Solution description
 
