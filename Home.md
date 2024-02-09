@@ -8,7 +8,7 @@
 ## Subgrupo 2:
 - Paola Campiño - p.campino@uniandes.edu.co - link 
 - Juan - j.charryg@uniandes.edu.co - link 
-- Alessandro - g.metzger@uniandes.edu.co - Link
+- Alessandro Metzger - g.metzger@uniandes.edu.co - Link
 
 
 ## **Table of content**
