@@ -49,29 +49,31 @@
     3. mini-games to test cognitive abilities of the driver before the ride.
 
 2. ### Problem descriptions and the decision
-    MS3-Activity **point 2**.
+   After brainstorming, our group collectively decided to focus on the issue of sustainable transportation on campus. This decision was based on the findings during our brainstorming session, which you can explore [here](https://github.com/ISIS3510-202410-Team11/Wiki/wiki/Sprint1:-MS2-Ideate-and-Prototype#brainstorming-sustainable-transportation-on-a-university-campus). We found it easier to converge on ideas, and this issue had a greater number of ideas rooted in 'rational choice.' Additionally, there was a deeper understanding of the problem . It is a topic that many of us casually discuss, and as a result, we have developed a profound understanding of it.
+
+   In contrast, when considering the 'Recycling Points in Bogotá,' we discovered that it presented a more creative challenge. Given the various ways to promoting ideas and lifestyles, during the brainstorming process is was difficult to converge on a central concept for the app.
 
 3. ### Empathy maps
- - [Empathy map Paola Campiño](https://uniandes-my.sharepoint.com/:p:/g/personal/p_campino_uniandes_edu_co/EWVofswImKRKhpPlk1KfZNgBVB38rSVdFLRR88BWkDYApw?e=E5Yv5m)
+- [Empathy map Paola Campiño](https://uniandes-my.sharepoint.com/:p:/g/personal/p_campino_uniandes_edu_co/EWVofswImKRKhpPlk1KfZNgBVB38rSVdFLRR88BWkDYApw?e=E5Yv5m)
 - [Empathy map Pablo Junco](https://www.canva.com/design/DAF8E2UajBs/Fbryau1asye-_IVPImESWQ/edit?utm_content=DAF8E2UajBs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Cristian Caro & Sebatian Pedraza](https://www.canva.com/design/DAF8EztB9Zk/pcTOFUH5N1epoZmkfs1GWg/edit?utm_content=DAF8EztB9Zk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Juan Alejandro Charry Gavilan](https://uniandes-my.sharepoint.com/:p:/g/personal/j_charryg_uniandes_edu_co/ERC7nWzP2JdAqHazgfbsj7YBO4Iw8N1K1PyE_wZ1W-p9UQ?e=4zbVzT)
 - [Empathy map Alessandro Metzger](https://uniandes-my.sharepoint.com/:p:/g/personal/g_metzger_uniandes_edu_co/EZZZorcqg1BFsuLSMl-YjWwBNtIY2qAC3vP-VaUDeE7Ivg?e=tFo7CL)
 
 4. ### Personas
- - [Personas: Current **Not** wheels users](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
+ - [Personas: Transmilenio User that does **not** uses Wheels](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
 
 5. ### Solution description
 
-The application is designed to facilitate sostenible transportation. We have 2 types of profiles(drivers and passengers), that are anonymous but trazable (names and animals that can be remembered). Drivers can be passengers, and both profiles must be verified with the university email.
+   The application is designed to facilitate sostenible transportation. We have 2 types of profiles(drivers and passengers), that are anonymous but trazable (names that are easy to remember). Drivers can be passengers, and both profiles must be verified with the university email.
 
-Drivers can create _"Trips"_  in which they specify, meeting point, the destination, time limitation in which people can subscribe to the trip, the maximum number of people that can subscribe and the fee. The creation of the  _"Trips"_ generates a qr or a code that helps the driver to validate that the passenger has arrived. 
+   Drivers can create _"Trips"_  in which they specify, meeting point, the destination, time limitation in which people can subscribe to the trip, the maximum number of people that can subscribe and the fee. The creation of the  _"Trips"_ generates a qr or a code that helps the driver to validate that the passenger has arrived. 
 
-Passengers are be able to use search through the marketplace of  _"Trips"_ with the help of filters, based on the zone they want as a destination, how full _"Trip"_, the transportation medium (car, motorcycle, bicycle) and the cost. When the passenger has decided on one  _"Trips"_ , the passenger pays the fee and goes to the meeting point.
+   Passengers are be able to use search through the marketplace of  _"Trips"_ with the help of filters, based on the zone they want as a destination, how full _"Trip"_, the transportation medium (car, motorcycle, bicycle) and the cost. When the passenger has decided on one  _"Trips"_ , the passenger pays the fee and goes to the meeting point.
 
-In the meeting point passengers and driver validate the identity with the qr code. So they can start the trip.
+    In the meeting point passengers and driver validate the identity with the qr code. So they can start the trip.
 
-At the end drivers and passengers are able to give feedback within themselves, and  drivers can block passenger if needed, so the next time the passenger does not  enter a future _"Trip"_ created by the driver.
+    At the end drivers and passengers are able to give feedback within themselves, and  drivers can block passenger if needed, so the next time the passenger does not  enter a future _"Trip"_ created by the driver.
 
 
    
