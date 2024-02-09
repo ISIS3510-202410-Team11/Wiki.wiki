@@ -63,15 +63,15 @@
 
 5. ### Solution description
 
-The application is designed to  facilitate sostenible transportation . In the application we have 2 different profiles , with two roles (Conductors and passengers), the profiles are anonymous but trazable. Conductors can be passengers both of this profiles must be verified with the university email.
+The application is designed to facilitate sostenible transportation. We have 2 types of profiles(drivers and passengers), that are anonymous but trazable (names and animals that can be remembered). Drivers can be passengers, and both profiles must be verified with the university email.
 
-Conductors can create _"Trips"_  in which they specify, meeting point, the destination, time limitation in which people can subscribe to the trip, the maximum number of people that can subscribe and the fee. The creation of the  _"Trips"_ generates a qr or a code that helps the conductor to validate that the user has arrived. 
+Drivers can create _"Trips"_  in which they specify, meeting point, the destination, time limitation in which people can subscribe to the trip, the maximum number of people that can subscribe and the fee. The creation of the  _"Trips"_ generates a qr or a code that helps the driver to validate that the passenger has arrived. 
 
-Passengers are be able to use search through the marketplace of  _"Trips"_ with the help of filters, based on the zone they want as a destination, how full _"Trip"_, the transportation medium (car, motorcycle, bicycle) and the cost. When the passenger has decided on one  _"Trips", the passenger pays the fee and goes to the meeting point.
+Passengers are be able to use search through the marketplace of  _"Trips"_ with the help of filters, based on the zone they want as a destination, how full _"Trip"_, the transportation medium (car, motorcycle, bicycle) and the cost. When the passenger has decided on one  _"Trips"_ , the passenger pays the fee and goes to the meeting point.
 
-In the meeting point passengers and conductors validate the identity with the qr code. So they can start the trip.
+In the meeting point passengers and driver validate the identity with the qr code. So they can start the trip.
 
-At the end conductors and passengers are able to give feedback within themselves, so condoctors can block passenger if needed.
+At the end drivers and passengers are able to give feedback within themselves, and  drivers can block passenger if needed, so the next time the passenger does not  enter a future _"Trip"_ created by the driver.
 
 
    
