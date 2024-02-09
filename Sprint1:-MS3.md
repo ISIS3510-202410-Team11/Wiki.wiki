@@ -55,6 +55,7 @@
  - [Empathy map Paola Campiño](https://uniandes-my.sharepoint.com/:p:/g/personal/p_campino_uniandes_edu_co/EWVofswImKRKhpPlk1KfZNgBVB38rSVdFLRR88BWkDYApw?e=E5Yv5m)
 - [Empathy map Pablo Junco](https://www.canva.com/design/DAF8E2UajBs/Fbryau1asye-_IVPImESWQ/edit?utm_content=DAF8E2UajBs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Cristian Caro & Sebatian Pedraza](https://www.canva.com/design/DAF8EztB9Zk/pcTOFUH5N1epoZmkfs1GWg/edit?utm_content=DAF8EztB9Zk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Empathy map Juan Alejandro Charry Gavilan](https://uniandes-my.sharepoint.com/:p:/g/personal/j_charryg_uniandes_edu_co/ERC7nWzP2JdAqHazgfbsj7YBO4Iw8N1K1PyE_wZ1W-p9UQ?e=4zbVzT)
 
 4. ### Personas
  - [Personas: Current **Not** wheels users](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
