@@ -55,7 +55,7 @@
 
 3. ### Empathy maps
 - [Empathy map Paola Campiño](https://drive.google.com/file/d/1ArrYEVD7aZF5jwQtUHUXdMGIgVIL74Gf/view?usp=sharing)
-- [Empathy map Pablo Junco](https://www.canva.com/design/DAF8E2UajBs/Fbryau1asye-_IVPImESWQ/edit?utm_content=DAF8E2UajBs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Empathy map Pablo Junco](https://www.canva.com/design/DAF8T18YP_8/b7KMuMJvm03Xcp-6zdVLKg/edit?utm_content=DAF8T18YP_8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Cristian Caro](https://www.canva.com/design/DAF8VAqSAVM/9ZmImBxP4peYwP8FgsfLsA/edit?utm_content=DAF8VAqSAVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Sebatian Pedraza](https://www.canva.com/design/DAF8V4sGSKg/7V3KnzhmKBCcv2fqNdNleg/edit?utm_content=DAF8V4sGSKg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Juan Alejandro Charry Gavilan](https://drive.google.com/file/d/1nvmGl4dsu-tI6UT627OcCLxBRw9WBiFe/view?usp=sharing)
