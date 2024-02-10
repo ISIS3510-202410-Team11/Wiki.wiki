@@ -54,7 +54,7 @@
    In contrast, when considering the 'Recycling Points in Bogotá,' we discovered that it presented a more creative challenge. Given the various ways to promoting ideas and lifestyles, during the brainstorming process is was difficult to converge on a central concept for the app.
 
 3. ### Empathy maps
-- [Empathy map Paola Campiño](https://uniandes-my.sharepoint.com/:p:/g/personal/p_campino_uniandes_edu_co/EWVofswImKRKhpPlk1KfZNgBVB38rSVdFLRR88BWkDYApw)
+- [Empathy map Paola Campiño](https://drive.google.com/file/d/1ArrYEVD7aZF5jwQtUHUXdMGIgVIL74Gf/view?usp=sharing)
 - [Empathy map Pablo Junco](https://www.canva.com/design/DAF8E2UajBs/Fbryau1asye-_IVPImESWQ/edit?utm_content=DAF8E2UajBs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Cristian Caro](https://www.canva.com/design/DAF8VAqSAVM/9ZmImBxP4peYwP8FgsfLsA/edit?utm_content=DAF8VAqSAVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Sebatian Pedraza](https://www.canva.com/design/DAF8V4sGSKg/7V3KnzhmKBCcv2fqNdNleg/edit?utm_content=DAF8V4sGSKg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
