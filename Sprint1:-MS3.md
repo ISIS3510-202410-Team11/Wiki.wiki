@@ -59,7 +59,7 @@
 - [Empathy map Cristian Caro](https://www.canva.com/design/DAF8VAqSAVM/9ZmImBxP4peYwP8FgsfLsA/edit?utm_content=DAF8VAqSAVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Sebatian Pedraza](https://www.canva.com/design/DAF8V4sGSKg/7V3KnzhmKBCcv2fqNdNleg/edit?utm_content=DAF8V4sGSKg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Juan Alejandro Charry Gavilan](https://drive.google.com/file/d/1nvmGl4dsu-tI6UT627OcCLxBRw9WBiFe/view?usp=sharing)
-- [Empathy map Alessandro Metzger](https://uniandes-my.sharepoint.com/:p:/g/personal/g_metzger_uniandes_edu_co/EZZZorcqg1BFsuLSMl-YjWwBNtIY2qAC3vP-VaUDeE7Ivg?e=tFo7CL)
+- [Empathy map Alessandro Metzger](https://uniandes-my.sharepoint.com/:p:/r/personal/g_metzger_uniandes_edu_co/Documents/Presentaci%C3%B3n.pptx?d=wb7a25996832a4550b2e2d2325f988d6c&csf=1&web=1&e=9KBAut)
 
 4. ### Personas
  - [Personas: Transmilenio User that does **not** use Wheels](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
