@@ -63,7 +63,7 @@
 
 4. ### Personas
  - [Personas: Transmilenio User that does **not** use Wheels](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
- - [Personas: Student that can drive to university](https://uniandes-my.sharepoint.com/:p:/r/personal/g_metzger_uniandes_edu_co/Documents/Presentaci%C3%B3n1.pptx?d=w1403a8b84ee24b12be6ab514ad7bc5c4&csf=1&web=1&e=1UaEjY)
+ - [Personas: Student that can drive to university](https://docs.google.com/presentation/d/1cALoVrP5a_UeFQk66HayPL526sC1ofooTuo0MR9hmcM/edit?usp=sharing)
 
  - [Persona: Student passenger](https://github.com/ISIS3510-202410-Team11/Wiki/assets/66105423/c7b2a9e1-e4fe-43d3-afd1-77aa66d62a6a)
 
