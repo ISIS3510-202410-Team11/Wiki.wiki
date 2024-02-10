@@ -58,7 +58,7 @@
 - [Empathy map Pablo Junco](https://www.canva.com/design/DAF8E2UajBs/Fbryau1asye-_IVPImESWQ/edit?utm_content=DAF8E2UajBs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Cristian Caro](https://www.canva.com/design/DAF8VAqSAVM/9ZmImBxP4peYwP8FgsfLsA/edit?utm_content=DAF8VAqSAVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Sebatian Pedraza](https://www.canva.com/design/DAF8V4sGSKg/7V3KnzhmKBCcv2fqNdNleg/edit?utm_content=DAF8V4sGSKg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- [Empathy map Juan Alejandro Charry Gavilan](https://uniandes-my.sharepoint.com/:p:/g/personal/j_charryg_uniandes_edu_co/ERC7nWzP2JdAqHazgfbsj7YBO4Iw8N1K1PyE_wZ1W-p9UQ?e=4zbVzT)
+- [Empathy map Juan Alejandro Charry Gavilan](https://drive.google.com/file/d/1nvmGl4dsu-tI6UT627OcCLxBRw9WBiFe/view?usp=sharing)
 - [Empathy map Alessandro Metzger](https://uniandes-my.sharepoint.com/:p:/g/personal/g_metzger_uniandes_edu_co/EZZZorcqg1BFsuLSMl-YjWwBNtIY2qAC3vP-VaUDeE7Ivg?e=tFo7CL)
 
 4. ### Personas
