@@ -18,3 +18,4 @@ The other personas can be found in [here](https://github.com/ISIS3510-202410-Tea
 ### 5. Business questions
 - [Questions](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ERHy1oE2VD9Hhz5z6HY8ZxYBHdvAQk0QkhdwQjV61ofjRg)
 ### 6. VD Map
+- [VD Map](https://drive.google.com/file/d/109JHOYUfJIq8eVVlQCzvqES3YSKT-I36/view?usp=sharing)
