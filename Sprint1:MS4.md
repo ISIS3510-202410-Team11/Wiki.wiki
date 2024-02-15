@@ -6,11 +6,11 @@
 ## MS4 Deliverables:
 ### 1. Description of the problems and the proposed solution (MUST)
 
-**Problem description:**
+#### **Problem description:**
 
 We are "share ride" and we aim to address the challenge of sustainable transportation on campus. It is often challenging to find shared transportation where both the driver and passenger can initiate communication in an organized manner, without getting involved in multiple conversations with other drivers and passengers simultaneously. While having a certainty that payments will be done and misbehaving passengers are addressed effectively.
 
-**Proposed solution:**
+#### **Proposed solution:**
 
 The application is designed to facilitate sostenible transportation. We have 2 types of profiles(drivers and passengers), that are anonymous but trazable (names that are easy to remember). Drivers can be passengers, and both profiles must be verified with the university email.
 
