@@ -49,7 +49,7 @@ Identify real problems that could be solved with a software system that
 ## 11. [Max 5 points] Provide QS quality scenarios:
 - [Quality scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EWuJRrYKW7lEtjg8xET0Sp4BEGctnQUivPfQpS2tTIg61g?e=ZjOFCp)
 ## 12. [Max 5 points] Ethics Component:
-- [Video]()
-- [Presentation](https://www.canva.com/design/DAF9E5YvG78/lBg9jy1s5ZucDYKCAsmRJg/edit?utm_content=DAF9E5YvG78&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Video](https://www.canva.com/design/DAF9Xyvcfwk/r7HBoUsCdEUsl-BpRQi1kw/watch?utm_content=DAF9Xyvcfwk&utm_campaign=designshare&utm_medium=link&utm_source=editor)
+- [Presentation](https://www.canva.com/design/DAF9Xyvcfwk/n--sSMAnxQ4rUdrqrvFiuQ/edit?utm_content=DAF9Xyvcfwk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ## 13 Individual process:
 - [Kanban board, issues](https://github.com/ISIS3510-202410-Team11/Wiki/projects?query=is%3Aopen)
