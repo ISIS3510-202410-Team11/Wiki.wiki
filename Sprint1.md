@@ -45,8 +45,14 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 
 - [Description of the problema with PAS Structure](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EdCH6yaK_C9Hrc_lQTjkPRIBrTlg5bcjjJI0gPToSVRxTQ)
 
+- [Description of the problema with PAS Structure document.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/14390718/PAS_problem_Alternative_solution.pdf)
+
+
 ## 3. [Max 5 points]  Context Canvas:
-- [Context canvas](https://drive.google.com/file/d/1yM0ir3wECemBuf5tti31nmi_ua-7Rm6E/view?usp=sharing)
+- [Context canvas](https://drive.google.com/file/d/1nW_IkYPuZjGZ7Tvgrp6Iv5-k02qo3bVD/view?usp=sharing)
+![Context canvas_v2 drawio](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/1928c03b-fde9-4d29-85ea-07408cbeb681)
+
+
 ## 4.[Max 5 points]  personas:
  - [Personas: Casual passenger](https://drive.google.com/file/d/1_6qWaE3lxBo4TrXcLgD2_dXLLu0tI8pN/view?usp=sharing)
  - [Personas: Driver](https://docs.google.com/presentation/d/1cALoVrP5a_UeFQk66HayPL526sC1ofooTuo0MR9hmcM/edit?usp=sharing)
@@ -67,9 +73,15 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 
 ## 7. [Max 10 points]  business questions:
 - [Questions](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ERHy1oE2VD9Hhz5z6HY8ZxYBHdvAQk0QkhdwQjV61ofjRg)
+- [business_questions.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/14390730/business_questions.pdf)
 
 ## 8. [Max 10 points] VD Map.
-- [VD Map](https://drive.google.com/file/d/109JHOYUfJIq8eVVlQCzvqES3YSKT-I36/view?usp=sharing)
+- [VD Map](https://drive.google.com/file/d/1nW_IkYPuZjGZ7Tvgrp6Iv5-k02qo3bVD/view?usp=sharing)
+
+
+![VD_MAP drawio](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/40c26e3b-23b8-4d98-8e65-09c97d9494f5)
+
+
 ## 9.Justification for questions + VDmap
 (viva voce)
 
@@ -78,7 +90,7 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 - [Functional Scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EcGinI6JFVZLvND8TW-2_98Bu76uuUfnNFeI4TxAC97sQw?e=kpT5JX)
 ## 11. [Max 5 points] Provide QS quality scenarios:
 - [Quality scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EWuJRrYKW7lEtjg8xET0Sp4BEGctnQUivPfQpS2tTIg61g?e=ZjOFCp)
-## 12. [Max 5 points] Ethics Component:
+## 12. [Max 40 points] Ethics Component:
 - [Video](https://www.canva.com/design/DAF9Xyvcfwk/r7HBoUsCdEUsl-BpRQi1kw/watch?utm_content=DAF9Xyvcfwk&utm_campaign=designshare&utm_medium=link&utm_source=editor)
 - [Presentation](https://www.canva.com/design/DAF9Xyvcfwk/n--sSMAnxQ4rUdrqrvFiuQ/edit?utm_content=DAF9Xyvcfwk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ## 13 Individual process:
