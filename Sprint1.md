@@ -76,7 +76,7 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 - [business_questions.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/14391316/business_questions_ms1.pdf)
 
 ## 8. [Max 10 points] VD Map.
-- [VD Map](https://drive.google.com/file/d/1nW_IkYPuZjGZ7Tvgrp6Iv5-k02qo3bVD/view?usp=sharing)
+- [VD Map](https://drive.google.com/file/d/109JHOYUfJIq8eVVlQCzvqES3YSKT-I36/view?usp=sharing)
 
 
 ![VD_MAP drawio](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/40c26e3b-23b8-4d98-8e65-09c97d9494f5)
@@ -88,7 +88,7 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 ## 10. [Max 5 points] Provide FS (functional scenarios):
 
 - [Functional Scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EcGinI6JFVZLvND8TW-2_98Bu76uuUfnNFeI4TxAC97sQw?e=kpT5JX)
-## 11. [Max 5 points] Provide QS quality scenarios:
+## 11. [Max 5 points] Provide QS (quality scenarios):
 - [Quality scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EWuJRrYKW7lEtjg8xET0Sp4BEGctnQUivPfQpS2tTIg61g?e=ZjOFCp)
 ## 12. [Max 40 points] Ethics Component:
 - [Video](https://www.canva.com/design/DAF9Xyvcfwk/r7HBoUsCdEUsl-BpRQi1kw/watch?utm_content=DAF9Xyvcfwk&utm_campaign=designshare&utm_medium=link&utm_source=editor)
