@@ -95,6 +95,9 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 ## 10. [Max 5 points] Provide FS (functional scenarios):
 
 - [Functional Scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EcGinI6JFVZLvND8TW-2_98Bu76uuUfnNFeI4TxAC97sQw?e=kpT5JX)
+- [Functional_scenarios.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/14391612/Functional_scenarios.pdf)
+
+
 ## 11. [Max 5 points] Provide QS (quality scenarios):
 - [Quality scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EWuJRrYKW7lEtjg8xET0Sp4BEGctnQUivPfQpS2tTIg61g?e=ZjOFCp)
 
