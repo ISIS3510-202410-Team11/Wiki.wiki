@@ -64,7 +64,7 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 - [Empathy map Paola Campiño](https://drive.google.com/file/d/1ArrYEVD7aZF5jwQtUHUXdMGIgVIL74Gf/view?usp=sharing)
 - [Empathy map Pablo Junco](https://www.canva.com/design/DAF8T18YP_8/b7KMuMJvm03Xcp-6zdVLKg/edit?utm_content=DAF8T18YP_8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [Empathy map Cristian Caro](https://www.canva.com/design/DAF8VAqSAVM/9ZmImBxP4peYwP8FgsfLsA/edit?utm_content=DAF8VAqSAVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- [Empathy map Sebatian Pedraza](https://www.canva.com/design/DAF8V4sGSKg/7V3KnzhmKBCcv2fqNdNleg/edit?utm_content=DAF8V4sGSKg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Empathy map Sebatian Pedraza](https://github.com/ISIS3510-202410-Team11/Wiki/files/14391306/Copia.de.EmpathyMapShare.1.pdf)
 - [Empathy map Juan Alejandro Charry Gavilan](https://drive.google.com/file/d/1nvmGl4dsu-tI6UT627OcCLxBRw9WBiFe/view?usp=sharing)
 - [Empathy map Alessandro Metzger](https://docs.google.com/presentation/d/1fNWUdhHYByYy_rUh5H9564W2RA77Gj_3JN_3CBzjXLc/edit?usp=sharing)
 
