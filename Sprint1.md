@@ -73,7 +73,7 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 
 ## 7. [Max 10 points]  business questions:
 - [Questions](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/ERHy1oE2VD9Hhz5z6HY8ZxYBHdvAQk0QkhdwQjV61ofjRg)
-- [business_questions.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/14390730/business_questions.pdf)
+- [business_questions.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/14391316/business_questions_ms1.pdf)
 
 ## 8. [Max 10 points] VD Map.
 - [VD Map](https://drive.google.com/file/d/1nW_IkYPuZjGZ7Tvgrp6Iv5-k02qo3bVD/view?usp=sharing)
