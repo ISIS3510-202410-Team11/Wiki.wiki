@@ -90,8 +90,14 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 - [Functional Scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EcGinI6JFVZLvND8TW-2_98Bu76uuUfnNFeI4TxAC97sQw?e=kpT5JX)
 ## 11. [Max 5 points] Provide QS (quality scenarios):
 - [Quality scenarios](https://uniandes-my.sharepoint.com/:w:/g/personal/p_campino_uniandes_edu_co/EWuJRrYKW7lEtjg8xET0Sp4BEGctnQUivPfQpS2tTIg61g?e=ZjOFCp)
-## 12. [Max 40 points] Ethics Component:
+
+## 12. Justification quality and functional scenarios:
+(Viva Voce)
+
+## 13. Justify design Processes and artifacts:
+(Viva Voce)
+## 14. [Max 40 points] Ethics Component:
 - [Video](https://www.canva.com/design/DAF9Xyvcfwk/r7HBoUsCdEUsl-BpRQi1kw/watch?utm_content=DAF9Xyvcfwk&utm_campaign=designshare&utm_medium=link&utm_source=editor)
 - [Presentation](https://www.canva.com/design/DAF9Xyvcfwk/n--sSMAnxQ4rUdrqrvFiuQ/edit?utm_content=DAF9Xyvcfwk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-## 13 Individual process:
+## 15 Individual process:
 - [Kanban board, issues](https://github.com/ISIS3510-202410-Team11/Wiki/projects?query=is%3Aopen)
