@@ -81,6 +81,13 @@ Share Ride connects verified Uniandinos through an organized carpooling app, pro
 
 ![VD_MAP drawio](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/40c26e3b-23b8-4d98-8e65-09c97d9494f5)
 
+ In this section you will find a summary of what the data bases may contain:
+ 1. Drivers database: Information in relation to trips and drivers.
+ 2.Payments database: Information in relation to transactions.
+ 3. Analitica data base: Contains information in relation to click to the different functionalities, login times and not operational information.
+ 4. Passengers data base: It contains information in relation to passengers.
+ 5. QR's database: information in relation to qr codes and trips.
+
 
 ## 9.Justification for questions + VDmap
 (viva voce)
