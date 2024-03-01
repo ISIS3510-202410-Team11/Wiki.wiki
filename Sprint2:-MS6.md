@@ -28,6 +28,8 @@ Our objective is to promote sustainable transportation. This involves advocating
 ### (ii) fonts:
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/120458a1-5228-4696-8118-6d7a6975e975)
+
+
 https://fonts.google.com/specimen/Poppins
 ### (iii) icons and images 
 
@@ -45,13 +47,19 @@ As for images it was decided that it would be used graphics with a minimalist de
 1. ios version: 
 
 
-[Link](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=5-2&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A2&show-proto-sidebar=1&mode=design)
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/b23d9e14-6a49-450b-bf08-2f261e7316cb)
+
+
+[Aquí puede probar el prototipo](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=5-2&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A2&show-proto-sidebar=1&mode=design)
 
 2. Android version:
 
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/d2e20931-2092-40e4-b03d-a9e699724aa7)
 
 
-[Link](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=147-19154&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=147%3A19154&show-proto-sidebar=1&mode=design)
+[Aquí mpuede probar el prototipo](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=147-19154&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=147%3A19154&show-proto-sidebar=1&mode=design)
+
+para más detalles ingrese al siguiente [Link](https://www.figma.com/file/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=0%3A1&mode=design&t=VJppYUwAXbcSr3Al-1)
 
 ### (v) navigational patterns.
 
