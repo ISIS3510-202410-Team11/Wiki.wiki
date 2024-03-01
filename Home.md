@@ -15,7 +15,9 @@
 
 0. [Contract](Contract)
 1. [Sprint 1](Sprint1)
-    * [MS1](https://github.com/ISIS3510-20241-Team10/Wiki/wiki/Sprint1:-MS1)
-    * [MS2](https://github.com/ISIS3510-20241-Team10/Wiki/wiki/Sprint1:-MS2)
+    * [MS1](https://github.com/ISIS3510-20241-Team11/Wiki/wiki/Sprint1:-MS1)
+    * [MS2](https://github.com/ISIS3510-20241-Team11/Wiki/wiki/Sprint1:-MS2)
     * [MS3](https://github.com/ISIS3510-202410-Team11/Wiki/wiki/Sprint1:-MS3)
     * [MS4](https://github.com/ISIS3510-202410-Team11/Wiki/wiki/Sprint1:MS4)
+1. [Sprint 2](Sprint2)
+    * [MS6](https://github.com/ISIS3510-20241-Team11/Wiki/wiki/Sprint2:-MS6)
