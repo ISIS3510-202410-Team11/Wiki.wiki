@@ -25,19 +25,33 @@ Ride Share  connects verified Uniandinos through an organized carpooling app, pr
 
 Our objective is to promote sustainable transportation. This involves advocating for transportation methods that involve low or zero emissions, are energy-efficient, and are affordable. Since our goal revolves around environmental and energy-friendly efficiency, we believe that green is the ideal color choice. We are considering variants that resemble plant imagery to align with the eco-friendly nature of our initiative.
 
-(ii) fonts:
+### (ii) fonts:
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/120458a1-5228-4696-8118-6d7a6975e975)
 https://fonts.google.com/specimen/Poppins
-(iii) icons and images; 
+### (iii) icons and images 
+
+Iconos:
+Android version uses material design icons:
+
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/5961a475-5bb2-4936-a0df-cbf0292ffa99)
 
 
-(iv) UI prototype; 
+Images:
+As for images it was decided that it would be used graphics with a minimalist design:
+
+
+### (iv) UI prototype; 
 1. ios version: 
-   [Link](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=5-2&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A2&show-proto-sidebar=1&mode=design)
+
+
+[Link](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=5-2&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A2&show-proto-sidebar=1&mode=design)
 
 2. Android version:
 
-   [Link](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=147-19154&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=147%3A19154&show-proto-sidebar=1&mode=design)
 
-(v) navigational patterns.
+
+[Link](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=147-19154&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=147%3A19154&show-proto-sidebar=1&mode=design)
+
+### (v) navigational patterns.
+
