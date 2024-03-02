@@ -38,13 +38,16 @@ Android version uses material design icons:
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/5961a475-5bb2-4936-a0df-cbf0292ffa99)
 
-iOS version uses this icons:
+iOS version uses this basicstate icons:
 [See iOS state icons](https://support.apple.com/es-co/guide/iphone/iphef7bb57dc/ios)
+Also, we will use this bank of images. We might use communication, object, devices, connectivity and transport categories:
+[Other icons](https://www.figma.com/community/file/1071188479894284426)
 
 
 Images:
 As for images it was decided that it would be used graphics with a minimalist design:
 
+Additionally, for OS, small icons like vehicles and payment methods will be based on 3D images.
 
 ### (iv) UI prototype; 
 1. ios version: 
