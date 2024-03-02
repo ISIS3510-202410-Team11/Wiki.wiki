@@ -33,7 +33,7 @@ Our objective is to promote sustainable transportation. This involves advocating
 https://fonts.google.com/specimen/Poppins
 ### (iii) icons and images 
 
-Iconos:
+Icons:
 Android version uses material design icons:
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/5961a475-5bb2-4936-a0df-cbf0292ffa99)
@@ -45,27 +45,54 @@ Also, we will use this bank of images. We might use communication, object, devic
 
 
 Images:
-As for images it was decided that it would be used graphics with a minimalist design:
 
-Additionally, for OS, small icons like vehicles and payment methods will be based on 3D images.
+Small icons like vehicles and payment methods will be based on 3D images.
+
+such as this images:
+
+
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/2f07c64a-bedf-4cc9-be34-7d3945ddb500)
+
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/fd6ac2b5-4620-4094-95e6-9a89f4729847)
+
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/2898683a-f889-4d2b-9aa4-6dd3b1e14a33)
+
+
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/645d10fb-9b81-42ba-ba6d-d7e27843c879)
 
 ### (iv) UI prototype; 
-1. ios version: 
+
+
+1. Android version:
+
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/351cdd05-120a-4bb0-8a62-7556bb55e094)
+
+
+In this [Link](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=147-19154&t=5VESdxwVWBbM1GrN-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=147%3A19154&show-proto-sidebar=1&mode=design) you can try out the prototype and navigation between views. 
+
+
+
+
+
+2. ios version: 
 
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/b23d9e14-6a49-450b-bf08-2f261e7316cb)
 
 
-[Aquí puede probar el prototipo](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=5-2&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A2&show-proto-sidebar=1&mode=design)
-
-2. Android version:
-
-![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/d2e20931-2092-40e4-b03d-a9e699724aa7)
+[In here you can try out the ios version](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=5-2&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=5%3A2&show-proto-sidebar=1&mode=design)
 
 
-[Aquí mpuede probar el prototipo](https://www.figma.com/proto/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=147-19154&t=kwQNRJa1YwzsW9Dl-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=147%3A19154&show-proto-sidebar=1&mode=design)
-
-para más detalles ingrese al siguiente [Link](https://www.figma.com/file/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=0%3A1&mode=design&t=VJppYUwAXbcSr3Al-1)
-
+We are aware that it may not be visible everything we have, but you can acces to this [Link](https://www.figma.com/file/2M8CeNPdCvIKBtYklFxr11/M%C3%B3viles-UX%2FUI?type=design&node-id=0%3A1&mode=design&t=VJppYUwAXbcSr3Al-1) to see everything in detail.
 ### (v) navigational patterns.
+
+In terms of navigation patterns we have decided that the Tab menu (Tab bar) at the bottom of the screen may be appropriate. In here you may see a example. In every page is the same, with the sabe four pages:
+
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/a3cd4e11-f99e-468f-821a-faaf72a8ac6e)
+
+
+For the Authentication step we don't use navigation patterns,  we use a back and next button, but with different names:
+The "Next" button is the green one, and the back button would be the X (ex). Here you will be able to see a example:
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/66585284-15c8-4c5b-8cc5-1d5cefe4b6d3)
+
 
