@@ -38,6 +38,9 @@ Android version uses material design icons:
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/5961a475-5bb2-4936-a0df-cbf0292ffa99)
 
+iOS version uses this icons:
+[See iOS state icons](https://support.apple.com/es-co/guide/iphone/iphef7bb57dc/ios)
+
 
 Images:
 As for images it was decided that it would be used graphics with a minimalist design:
