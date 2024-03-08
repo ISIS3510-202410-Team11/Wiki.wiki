@@ -23,11 +23,17 @@ Ride Share connects verified Uniandinos through an organized carpooling app, pro
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/50cf81ce-7767-49ab-86ec-9f8ffc06306a)
 
-4. Bykes type of transport are supported via create, check trips views and reserve spot:
+4. Greener solutions such as Bykes type of transport are supported via create, check trips views and reserve spot:
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/3859d829-443d-4601-9f8f-2a7cb432afdc)
 
-5. 
+5. reliability in the community via review, this are supported by the activity view, review view for the driver and passenger. 
+
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/23a99e09-3f09-44fa-8330-da85010e8d43)
+![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/36de90a0-4ab7-4218-b539-1751114759c0)
+
+
+5. Review system
 ### 2.[Max 20 points] At this point you have defined all the important aspects of UI/UX (e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) icons; (iv) images and illustrations (v) UI prototype; (vi) navigational patterns.). Now you must apply these aspects and concepts to your prototype. You must design and show us these aspects in 2*X views (mockups). X is the number of members of your group.
 
 
