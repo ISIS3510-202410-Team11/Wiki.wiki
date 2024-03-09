@@ -5,11 +5,11 @@ At this point you only have ONE idea, in which you should go deeper and really u
 ### 1.[Max 5 points] At this point you have identified basic value proposition of your solution. Now, you have to complement it taking into account the following questions, How do the smart features help me to generate value?, How do the CAS features help me to generate value?.
 
 **Value proposition:**
-Ride Share connects verified Uniandinos through an organized carpooling app, providing a organized trip-planning experience. Drivers are able to set personalized fees, and vehicle types. By promoting a sustainable way of transportation Ride Share facilitates and promotes bike a method of transportation, by allowing you to connect with people that have the same destination and fascination group bicycle trips. Our robust review system fosters trust within the community, ensuring a reliable and secure carpooling experience.
+RideShare connects verified Uniandinos through a secure carpooling app, ensuring anonymity for users while authenticating their university affiliation to prevent harassment. Our platform prioritizes safety with an automated payment system, addressing concerns about fair compensation for workers. Enjoy an organized trip-planning experience with personalized fees, various vehicle options, and the added benefit of promoting sustainable transportation, including group bicycle trips for like-minded enthusiasts. Trust our robust review system for a reliable and secure carpooling journey, allowing you to block and report passengers and drivers when it is needed.
 
 **How to generate value**
 
-1. The creation of rides and the subscription of ride proposes value proposition since is related to the carpooling core functionality and why most of the users are interested in the app.
+1. verified Uniandinos through a secure carpooling app, ensuring anonymity for users while authenticating their university affiliation to prevent harassment.
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/9ad4f068-1af3-4812-89a6-4a63748ab62b)
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/90643d7e-6606-4763-a512-4447b07fe1e0)
@@ -23,11 +23,11 @@ Ride Share connects verified Uniandinos through an organized carpooling app, pro
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/50cf81ce-7767-49ab-86ec-9f8ffc06306a)
 
-4. Greener solutions such as Bykes type of transport are supported via create, check trips views and reserve spot:
+4. promoting sustainable transportation, including group bicycle trips for like-minded enthusiasts:
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/3859d829-443d-4601-9f8f-2a7cb432afdc)
 
-5. reliability in the community via review, this are supported by the activity view, review view for the driver and passenger. 
+5.  Trust our robust review system for a reliable and secure carpooling journey, allowing you to block and report passengers and drivers when it is needed. 
 
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/23a99e09-3f09-44fa-8330-da85010e8d43)
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/36de90a0-4ab7-4218-b539-1751114759c0)
