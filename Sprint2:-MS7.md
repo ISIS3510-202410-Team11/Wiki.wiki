@@ -7,6 +7,53 @@ At this point you only have ONE idea, in which you should go deeper and really u
 **Value proposition:**
 RideShare connects verified Uniandinos through a secure carpooling app, ensuring anonymity for users while authenticating their university affiliation to prevent harassment. Our platform prioritizes safety with an automated payment system, addressing concerns about fair compensation for workers. Enjoy an organized trip-planning experience with personalized fees, various vehicle options, and the added benefit of promoting sustainable transportation, including group bicycle trips for like-minded enthusiasts. Trust our robust review system for a reliable and secure carpooling journey, allowing you to block and report passengers and drivers when it is needed.
 
+
+**CAS Features**
+
+CASF-01. User Authentication: Our carpooling app includes multi-factor authentication options such as requiring a password and a verification code sent via email. The email verification process is crucial for confirming the identity of the user and ensuring that the account is not being registered fraudulently. By implementing additional layers such as security questions, we can further secure user accounts against unauthorized access.
+
+CASF-02. User Registration System: Our signup process validates that new users are part of the university community by requiring a university email domain during registration. This approach not only simplifies the verification process but also ensures that our service remains exclusive to the university members. 
+
+CASF-02. Profile Management: Users can manage their personal details within the app, including the ability to specify whether they want to join as a passenger or apply for driver permissions.
+
+CASF-03. Payment Gateway Integration: The application's in-app payment system supports seamless transactions, allowing users to pay for rides without the need for cash. This integration not only provides convenience but also ensures that all payments are tracked and securely processed. 
+
+CASF-04. Transaction History: Record a comprehensive history of all user transactions.
+
+CASF-05. Rating and Review System: Our rating and review system allows users to provide feedback on their rides and on other users. 
+
+CASF-06. Scheduling System: The app allows drivers to set their availability, indicating when they are willing to offer rides.
+
+CASF-07. Booking Seat Management: Passengers can book a specific seat in the car, ensuring comfort preferences are met and eliminating confusion during the carpooling process.
+
+CASF-08. Our app includes rigorous background checks and document verification to ensure the safety and reliability of drivers on the platform. This process involves checking driving records, vehicle registration, and insurance details to maintain high safety standards. Driver verification is an ongoing process, ensuring that credentials are up-to-date and that only qualified individuals are behind the wheel.
+
+CASF-09. Compliance Enforcement: The app is designed to adhere to all legal and policy requirements, including traffic laws, university policies, and data protection regulations.
+
+CASF-10. Real-time Availability Status: Our system shows the real-time availability of drivers and riders, enabling instant ride matches and efficient planning. This feature is especially useful for last-minute ride requests.
+
+CASF-11. Data Encryption: We employ robust data encryption techniques to protect personal and payment information stored within the app. 
+
+CASF-12. Emergency Contact Integration: Quick access to emergency services is integrated into the app, providing users with peace of mind and a safety net while using the carpooling service.
+
+
+CASF-13. Document Storage: The app includes a secure document storage system for drivers to upload and manage necessary documents such as licenses, insurance, and vehicle registration.
+
+CASF-14. Car Details Management: Drivers are able to list comprehensive vehicle information, including make, model, color, Wi-Fi or charging ports.
+
+
+**Smart Features**
+
+SFF-01. Automated Notifications and Reminders: Our app sends timely automated notifications and reminders to users about upcoming rides, changes to scheduled trips, or promotions.  
+
+SFF-02. User Location Awareness: The app is equipped with user location awareness to facilitate efficient pick-up and drop-off coordination.
+
+SFF-03. User Behavior Tracking: By tracking user behavior, the app can provide more personalized and efficient carpooling experiences.
+
+SFF-04. Passanger Smart Notifications: Context-aware alerts are designed to provide users with the most relevant information when it's most needed. For passangers this means receiving timely updates about scheduled trips to their frequently visited destinations.
+
+SFF-05. Driver Smart Notifications: Context-aware alerts are designed to provide users with the most relevant information when it's most needed. For driver it involves getting proactive alerts about upcoming departures, helping them plan their routes and manage their time efficiently.
+
 **How to generate value**
 
 1. verified Uniandinos through a secure carpooling app, ensuring anonymity for users while authenticating their university affiliation to prevent harassment.
