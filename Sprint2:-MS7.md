@@ -80,7 +80,6 @@ SFF-05. Driver Smart Notifications: Context-aware alerts are designed to provide
 ![image](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/36de90a0-4ab7-4218-b539-1751114759c0)
 
 
-5. Review system
 ### 2.[Max 20 points] At this point you have defined all the important aspects of UI/UX (e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) icons; (iv) images and illustrations (v) UI prototype; (vi) navigational patterns.). Now you must apply these aspects and concepts to your prototype. You must design and show us these aspects in 2*X views (mockups). X is the number of members of your group.
 
 
