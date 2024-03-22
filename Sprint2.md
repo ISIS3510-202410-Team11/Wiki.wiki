@@ -15,15 +15,29 @@ The implemented BQ should be part of the list you made for the Sprint 1
 deliverable. (This is evaluated in the Wiki). Remember it is mandatory that the BQs
 must be implemented in the analytics system.
 
-**Type 2: **
+**Type 2:**
 - How many features after logging does the driver profile use before they reach to finally to “create a trip” feature? 
 
 
 Justification: This question focuses on understanding if the driver type of profile is taking too much time to find the main feature to create trips. How can we make this process faster and easier for the user. 
 
-### 2. [Max 5 points] Analytics pipeline (AP). Describe and deliver a diagram of your
-design of your analytics stack/pipeline. (This is evaluated in the Wiki).
 
+
+
+
+### 2. [Max 5 points] Analytics pipeline (AP). Describe and deliver a diagram of your design of your analytics stack/pipeline. (This is evaluated in the Wiki).
+
+![pipeline](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/d4f9243c-c7c2-494f-8969-f4f4f97a012a)
+
+
+
+The data capture process occurs on mobile devices, where user clicks and access to specific features are recorded and subsequently sent to the data ingestion section.
+
+Here, databases related to authentication analytics, travel creation analytics, travel subscription analytics, and review analytics are stored. We utilize Firebase for this purpose. It's important to note that these analytics databases primarily contain information regarding user interactions with the system, such as feature usage, time spent on tasks, responses to notifications, and other system-related metrics. These analytics databases are intended to address various business questions.
+
+Then, we have the data processing section, which utilizes Cloud Functions provided by Firebase. This enables us to clean the data and ensure its consistency and completeness.
+
+The cleaned data is then stored in a Firebase Realtime Database, which is connected to the data processing phase carried out with Dask. Finally, the analyzed data is presented using Power BI.
 
 
 
@@ -34,6 +48,9 @@ design patterns and tactics that you are going to use. To show these architectur
 design choices use as many diagrams as needed. Remember that all the artifacts
 should have a rationale that helps the reader understand the diagram. A diagram
 without rationale will not be valid. (This is evaluated in the Wiki)
+
+
+
 
 ### 5. [Max 10 points] Viva Voce – Part 1 (AP and BQ). You should be able to justify and
 explain the implemented analytics pipeline and X business questions (BQ). (This is
