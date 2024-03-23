@@ -39,7 +39,8 @@ Then, we have the data processing section, which utilizes Cloud Functions provid
 
 The cleaned data is then stored in a Firebase Realtime Database, which is connected to the data processing phase carried out with Dask. Finally, the analyzed data is presented using Power BI.
 
-
+Pipeline iOS
+![DataPipelineRideShare](https://github.com/ISIS3510-202410-Team11/Wiki/assets/69738827/60bf1d99-94d9-4741-9b64-318d0e162e1a)
 
 
 ### 3. [Max 15 points] Architectural design (AD), You should provide a complete
