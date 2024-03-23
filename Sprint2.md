@@ -120,3 +120,11 @@ authentication should be connected to the backend).
 
 ### Ethical component
 [Video](https://www.canva.com/design/DAGAPC-3yHA/Onw3E5uSEs8AYX5EFmG8KQ/watch?utm_content=DAGAPC-3yHA&utm_campaign=designshare&utm_medium=link&utm_source=editor)
+
+
+[Max 20 points] You use the existing repository tools (i.e., Milestones, issues,
+squash and merge request/approval, Kanban board, verbose commits). These
+points will be graded considering the completeness of the tasks.
+
+[Kotlin](https://github.com/orgs/ISIS3510-202410-Team11/projects/3)
+[Swift](https://github.com/orgs/ISIS3510-202410-Team11/projects/1)
