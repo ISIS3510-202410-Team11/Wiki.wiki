@@ -42,6 +42,9 @@ The cleaned data is then stored in a Firebase Realtime Database, which is connec
 Pipeline iOS
 ![DataPipelineRideShare](https://github.com/ISIS3510-202410-Team11/Wiki/assets/69738827/60bf1d99-94d9-4741-9b64-318d0e162e1a)
 
+The datasources are based on users information, which comes from user db information to all the sensors the users normally use or do not. We are able to collect app information which refers to time spent on app, clicks on certain features, etc. With all these data collected, the idea is to transform it into different JSON files, which are compatible with Firebase storage system. Once all the data is transformed into JSON, it can be stored as documents. Firebase works with documents so keeping a constant structure is important for the different files. 
+
+Once data is stored in the same format, data can be transformed into valuable information. In that process, Tableau will be the tool to display various dashboards that compare and contrast all kind of information. After doing, some analysis of the information with dashboards, and other visualization tools, important decisions can be taken. Those decisions may answer the business questions defined on Design Thinking process. And, might give us insights for our app.
 
 ### 3. [Max 15 points] Architectural design (AD), You should provide a complete
 architecture design that shows us the Architecture design, architecture, and
@@ -54,6 +57,9 @@ Architecture Design Swift (iOS)
 
 ![DeploymentRideShare](https://github.com/ISIS3510-202410-Team11/Wiki/assets/69738827/aa89f354-934c-4e7e-ba15-04421824d56c)
 
+The way the flow works is: From the users device the app will be executed. The first step for the user is to login/sign in, in other words, authenticate using firebase authentication system. Once the user is authorized, it will be available for him the Views that compose the app. Base on the users role some views will be displayed or not. Once the user arrives to any view and performs any trigger action, the view model (which has the logic) will interact him the user in order to deliver the service. During that process the views will be updated thanks to the Observable pattern, which allows viewmodels to communicate with views without giving any chances to any view to know something about the viewmodel. The viewmodel will use the model to instance the different objects and create value with them, which is, deliver the service. In all the steps to deliver the service, if the user entered any information by forms or just any action (app data such as clicks, time, ect), data can be stored into Firebase.
+
+For more detail:
 [PatternsJustificationiOS](https://github.com/ISIS3510-202410-Team11/Wiki/files/14729890/PatternsJustification.pdf)
 
 
