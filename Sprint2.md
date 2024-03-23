@@ -117,3 +117,6 @@ e. 1 functionality that allows users authentication.
 f. 1 functionality that uses external services. (One functionality different form
 authentication should be connected to the backend).
 
+
+### Ethical component
+[Video](https://www.canva.com/design/DAGAPC-3yHA/Onw3E5uSEs8AYX5EFmG8KQ/watch?utm_content=DAGAPC-3yHA&utm_campaign=designshare&utm_medium=link&utm_source=editor)
