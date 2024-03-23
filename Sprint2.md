@@ -23,8 +23,6 @@ Justification: This question focuses on understanding if the driver type of prof
 
 
 
-
-
 ### 2. [Max 5 points] Analytics pipeline (AP). Describe and deliver a diagram of your design of your analytics stack/pipeline. (This is evaluated in the Wiki).
 
 ![pipeline](https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/d4f9243c-c7c2-494f-8969-f4f4f97a012a)
@@ -80,16 +78,18 @@ implement one BQ.
 - 5. Filter trips.
 
 iOS team:
-1. Authenticate users using database (log in / sign in)
+1. Authenticate users using database service Firebase (log in / sign in)
 2. Choosing location from a real time map
-3. View the different offers for the location chose
-4. Register a vehicle for a driver user using camera
-5. Use phone accelerometer to check possible crashes or accidents
+3. View the different offers for the location the user chose
+4. Register a vehicle for a driver using camera or album photos
+5. Use phone accelerometer (it can be used to determine accidents)
+
 
 ### [Max 10 points] Viva Voce – Part 1 (AP and BQ). You should be able to justify and
 explain the implemented analytics pipeline and X business questions (BQ).
 
 iOS team chose Business Question #2.
+How many features after logging does the driver profile use before they reach to finally to “create a trip” feature? 
 
 ### 6. [Max 15 points] Viva Voce – Part 2 (AD implementation and Arguments).
 Implement X architectural and design patterns in mobile applications. You should
