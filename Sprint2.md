@@ -40,6 +40,7 @@ Then, we have the data processing section, which utilizes Cloud Functions provid
 The cleaned data is then stored in a Firebase Realtime Database, which is connected to the data processing phase carried out with Dask. Finally, the analyzed data is presented using Power BI.
 
 Pipeline iOS
+
 ![DataPipelineRideShare](https://github.com/ISIS3510-202410-Team11/Wiki/assets/69738827/60bf1d99-94d9-4741-9b64-318d0e162e1a)
 
 The datasources are based on users information, which comes from user db information to all the sensors the users normally use or do not. We are able to collect app information which refers to time spent on app, clicks on certain features, etc. With all these data collected, the idea is to transform it into different JSON files, which are compatible with Firebase storage system. Once all the data is transformed into JSON, it can be stored as documents. Firebase works with documents so keeping a constant structure is important for the different files. 
@@ -78,8 +79,17 @@ implement one BQ.
 - 4. Visualice the trips created
 - 5. Filter trips.
 
+iOS team:
+1. Authenticate users using database (log in / sign in)
+2. Choosing location from a real time map
+3. View the different offers for the location chose
+4. Register a vehicle for a driver user using camera
+5. Use phone accelerometer to check possible crashes or accidents
+
 ### [Max 10 points] Viva Voce – Part 1 (AP and BQ). You should be able to justify and
 explain the implemented analytics pipeline and X business questions (BQ).
+
+iOS team chose Business Question #2.
 
 ### 6. [Max 15 points] Viva Voce – Part 2 (AD implementation and Arguments).
 Implement X architectural and design patterns in mobile applications. You should
@@ -94,7 +104,7 @@ Viva-Voce)
 X = is equal to the number of members in the subgroup. Each of you should
 implement at least one view. 
 
-
+iOS team views correspond to implemented features.
 
 ### 8. [Max 35 points] Viva Voce – Part4 (IF). You must be able to present and justify all
 the implemented features. (This is evaluated in the Viva-Voce) You should at least
