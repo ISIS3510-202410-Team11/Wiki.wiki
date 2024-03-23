@@ -49,6 +49,11 @@ design choices use as many diagrams as needed. Remember that all the artifacts
 should have a rationale that helps the reader understand the diagram. A diagram
 without rationale will not be valid. (This is evaluated in the Wiki)
 
+Architecture Design Swift (iOS)
+
+![DeploymentRideShare](https://github.com/ISIS3510-202410-Team11/Wiki/assets/69738827/aa89f354-934c-4e7e-ba15-04421824d56c)
+
+[PatternsJustification.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/14729890/PatternsJustification.pdf)
 
 
 
