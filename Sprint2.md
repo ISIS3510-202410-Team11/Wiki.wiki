@@ -53,7 +53,7 @@ Architecture Design Swift (iOS)
 
 ![DeploymentRideShare](https://github.com/ISIS3510-202410-Team11/Wiki/assets/69738827/aa89f354-934c-4e7e-ba15-04421824d56c)
 
-[PatternsJustification.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/14729890/PatternsJustification.pdf)
+[PatternsJustificationiOS](https://github.com/ISIS3510-202410-Team11/Wiki/files/14729890/PatternsJustification.pdf)
 
 
 
