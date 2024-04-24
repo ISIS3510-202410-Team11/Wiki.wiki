@@ -15,6 +15,8 @@ Ethics [max 46 points] – See syllabus for instructions and more information in
 
 ### 2. List of features (Paola):
 
+#### SPRINT 3
+
 1. Save new locations
 - threading strategy 
 2. Sign Up:
@@ -27,4 +29,13 @@ Ethics [max 46 points] – See syllabus for instructions and more information in
 5. Get trips and filters filter trips ( :
 - with caching strategy (LinkedHashMap)
 - cache then network
+
+
+#### SPRINT 2
+
+1. Sing up 
+2. Business question 2  how many clicks :
+3. Context aware: Add new location:
+4. Sensor: Add new location:
+5. Look trips
 
