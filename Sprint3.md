@@ -12,3 +12,19 @@
 Ethics [max 46 points] – See syllabus for instructions and more information in the competences sheet. [Deadline is the same as the deliverable NOT the co- evaluation
 
 - [Video]()
+
+### 2. List of features (Paola):
+
+1. Save new locations
+- threading strategy 
+2. Sign Up:
+- with eventual conectivity
+3. add a picture to saved new location (soon):
+- with local storage
+4. Map with eventual connectivity (soon):
+- with caching 
+
+5. Get trips and filters filter trips ( :
+- with caching strategy (LinkedHashMap)
+- cache then network
+
