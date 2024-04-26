@@ -43,6 +43,27 @@ e. Specify what is your multi-threading strategy(ies).
 f. Specify what is your caching strategy(ies).
 
 
+Paola Andrea Campiño:
+
+a. List all the features that you will deliver in this sprint (including those that
+you already had in Sprint 2).
+   - Show most popular destinations.
+   - Sing Up
+   - Search for trip (using a map, gps, and latitud longitud to street name API)
+   - Profile of the user
+b. Specify what are your BQs for this sprint.
+
+c. Specify what is your eventual connectivity strategy(ies).
+   - Kotlin: Eventual connectivity scenario 1: When connectivity is recovered sign up form is send.
+
+d. Specify what is your local storage strategy(ies).
+
+e. Specify what is your multi-threading strategy(ies).
+   - Coroutines with the http consultations of translation of latitud longitud to street names
+   - Coroutines to check connectivity.
+f. Specify what is your caching strategy(ies).
+
+
 
 #### Ethics [max 46 points] – See syllabus for instructions and more information in the competences sheet. [Deadline is the same as the deliverable NOT the co- evaluation
 
