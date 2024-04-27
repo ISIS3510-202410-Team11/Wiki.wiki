@@ -43,27 +43,41 @@ e. Specify what is your multi-threading strategy(ies).
 f. Specify what is your caching strategy(ies).
 
 
-Paola Andrea Campiño:
+### Android kotlin Group
 
 a. List all the features that you will deliver in this sprint (including those that
 you already had in Sprint 2).
    - Show most popular destinations.
-   - Sing Up
-   - Search for trip (using a map, gps, and latitud longitud to street name API)
+   - Sign Up
+   - Log In
+   - Create Vehicle ( the use of camera as sensor)
+   - Add location
+   - Search for Trip (using a map, gps, and latitud longitud to street name API)
    - Profile of the user
 
 b. Specify what are your BQs for this sprint.
+   - BQ type 2: How many clicks it takes to create a trip.
 
 c. Specify what is your eventual connectivity strategy(ies).
-   - Kotlin: Eventual connectivity scenario 1: When connectivity is recovered sign up form is send.
+   - Eventual Connectivity scenario 1: The form of the vehicle created is send after connectivity is recovered.
+   - Eventual connectivity scenario 2: When connectivity is recovered sign up form is send.
+   - Eventual connectivity scenario 6 and 7: After losing connection saved trip are shown and it is updated after recovering connection
+ 
+
 
 d. Specify what is your local storage strategy(ies).
+   - Save photos of the vehicle being register.
+   - Eventual connectivity scenario 6 and 7: In shared preferences the top 5 most popular locations are saved in shared preferences.
+   
+
 
 e. Specify what is your multi-threading strategy(ies).
-   - Coroutines with the http consultations of translation of latitud longitud to street names
+   - Coroutines with the http consultations of translation of latitud longitud to street names.
    - Coroutines to check connectivity.
+   - Coroutines when saving in sharedpreferences popular locations
 
 f. Specify what is your caching strategy(ies).
+   - caching strategy in the vehicle form 
 
 ### Swift Group
 
