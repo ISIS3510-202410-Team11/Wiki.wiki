@@ -63,7 +63,30 @@ e. Specify what is your multi-threading strategy(ies).
    - Coroutines to check connectivity.
 f. Specify what is your caching strategy(ies).
 
+Cristian Caro
+a. List all the features that you will deliver in this sprint (including those that
+you already had in Sprint 2).
+   - Map creation
+   - Search a location with autocomplete
+   - Create a route to the destination and estimates time
+   - Pick a 'driver' 
+   - Payment process (no API for payment yet)
+b. Specify what are your BQs for this sprint.
 
+
+c. Specify what is your eventual connectivity strategy(ies).
+   - Swift: Scenario 3
+   - Swift: Scenario 4
+   - Swift: Scenario 5
+
+d. Specify what is your local storage strategy(ies).
+   - Swift: None
+
+e. Specify what is your multi-threading strategy(ies).
+   - Threads for consulting firebase documents
+
+f. Specify what is your caching strategy(ies).
+   - Swift: Cache aka User defaults for scenario 5
 
 #### Ethics [max 46 points] – See syllabus for instructions and more information in the competences sheet. [Deadline is the same as the deliverable NOT the co- evaluation
 
