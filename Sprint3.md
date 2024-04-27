@@ -8,6 +8,9 @@
 
 #### 2. [Max 15 points] Design solutions with eventual connectivity strategies and argue your choices. You must describe which eventual connectivity scenarios are you going to manage. Moreover, you should describe your eventual connectivity scenarios and show how the app behaves on them (This is evaluated in the Wiki)
 
+Description of all quality scenarios in the following file:
+
+[eventual connectivity scenarios.pdf](https://github.com/ISIS3510-202410-Team11/Wiki/files/15137773/eventual.connectivity.scenarios.pdf)
 
 
 #### 3. [Max 10 points] Implement X business questions (BQ). These questions are different from the BQs from Sprint 2. (This is evaluated during the Viva voce)
