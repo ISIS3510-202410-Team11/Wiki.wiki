@@ -73,6 +73,7 @@ you already had in Sprint 2).
    - LogIn with FaceId
    - Create user/driver
    - Create car
+   - Create trip
    - Map creation
    - Search a location with autocomplete
    - Create a route to the destination and estimates time
@@ -91,11 +92,10 @@ to 5:00pm)
    - Type 4: How many times does a user use the app to travel to the university?
 
 c. Specify what is your eventual connectivity strategy(ies).
-   - Network falling back to cache: Profile information
-   - Cached on network response: When creating a car, if there is no connection, some generic icons will be shown as car image. When the connection is back, the image gets loaded to local storage after the connection to internet.
-   - Cached on network response: When a user is created it is saved on cache after network.
-   - Network only: When creating a user or any object. When using any map functionality.
-   - Generic callback: Most functionalities when something goes wrong, usually more for map features.
+   - Network falling back to cache: Profile information is displayed from cache when there is no connection. This is because the information is easy to store as it is plain text and, the profile a main view, so it is important to keep it shown, even though, it is not the most recent version when network connection fails.
+   - Cached on network response: When creating a car, if there is no connection, some generic icons will be shown as car image. When the connection is back, the image gets loaded to local storage after the connection to internet. The idea is to show icons while the car images are downloaded and shown in the UI. This is very positive as it makes sure the user does not experience white spaces or no image generic icons. When a user is created with connection (or after getting back the connection), it is saved on cache in order to update the profile information.
+   - Network only: When creating a user or any object. When using any map functionality. The reason behind is that, we want to create objects so we need a connection to send the POST request. Also, when using the map, as it is an API, connection is needed to see the map, search a place and generate a route with calculated times. The only information stored is after the trip is created is both locations. 
+   - Generic callback: Most functionalities when something goes wrong and is not managed, usually more for map features. When there is no connection, the map might fail. The idea is to manage the error showing all type of messages to the user to make sure the user understands is a problem with network, not the app. 
 
 d. Specify what is your local storage strategy(ies).
    - Store images for the cars that a driver has created
