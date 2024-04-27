@@ -64,6 +64,7 @@ e. Specify what is your multi-threading strategy(ies).
 f. Specify what is your caching strategy(ies).
 
 Cristian Caro
+
 a. List all the features that you will deliver in this sprint (including those that
 you already had in Sprint 2).
    - Map creation
