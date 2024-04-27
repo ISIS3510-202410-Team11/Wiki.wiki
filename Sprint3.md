@@ -110,6 +110,9 @@ f. Specify what is your caching strategy(ies).
 
 #### Ethics [max 46 points] – See syllabus for instructions and more information in the competences sheet. [Deadline is the same as the deliverable NOT the co- evaluation
 
-- [Video]()
+- [Video](https://www.canva.com/design/DAGDMKrRSFk/IDadt-vt_S20TP6M2qn3lA/watch?utm_content=DAGDMKrRSFk&utm_campaign=designshare&utm_medium=link&utm_source=editor)
+
+
+[SPRINT3_Ethical component_video.zip](https://github.com/ISIS3510-202410-Team11/Wiki/files/15137136/SPRINT3_Ethical.component_video.zip)
 
 
