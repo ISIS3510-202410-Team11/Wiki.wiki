@@ -59,14 +59,15 @@ b. Specify what are your BQs for this sprint.
    - BQ type 2: How many clicks it takes to create a trip.
 
 c. Specify what is your eventual connectivity strategy(ies).
-   - Eventual Connectivity scenario 1: The form of the vehicle created is send after connectivity is recovered.
+   - Eventual Connectivity scenario 9: The form of the vehicle created is send after connectivity is recovered.
+   - Eventual Connectivity scenario 8: The user is filling the form and the network connection is gone, acceptable values for color and mark in the the vehicle form are stored in the cache waiting for network connection to be updated.
    - Eventual connectivity scenario 2: When connectivity is recovered sign up form is send.
    - Eventual connectivity scenario 6 and 7: After losing connection saved trip are shown and it is updated after recovering connection
  
 
 
 d. Specify what is your local storage strategy(ies).
-   - Save photos of the vehicle being register.
+   - Save photos of the vehicle form.
    - Eventual connectivity scenario 6 and 7: In shared preferences the top 5 most popular locations are saved in shared preferences.
    
 
@@ -77,7 +78,7 @@ e. Specify what is your multi-threading strategy(ies).
    - Coroutines when saving in sharedpreferences popular locations
 
 f. Specify what is your caching strategy(ies).
-   - caching strategy in the vehicle form 
+   - caching strategy in the vehicle form, the color and mark optional values are stored in the cache, if the network comes back then they are updated.
 
 ### Swift Group
 
