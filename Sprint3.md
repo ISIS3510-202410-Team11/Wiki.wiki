@@ -99,7 +99,7 @@ c. Specify what is your eventual connectivity strategy(ies).
    - Generic callback: Most functionalities when something goes wrong and is not managed, usually more for map features. When there is no connection, the map might fail. The idea is to manage the error showing all type of messages to the user to make sure the user understands is a problem with network, not the app. 
 
 d. Specify what is your local storage strategy(ies).
-   - Store images for the cars that a driver has created
+   - Store icon images for the cars that a driver has created
 
 e. Specify what is your multi-threading strategy(ies).
    - Threads for consulting firebase documents
