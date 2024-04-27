@@ -63,31 +63,46 @@ e. Specify what is your multi-threading strategy(ies).
    - Coroutines to check connectivity.
 f. Specify what is your caching strategy(ies).
 
-Cristian Caro
+Swift Group
 
 a. List all the features that you will deliver in this sprint (including those that
 you already had in Sprint 2).
+   - LogIn/SignUp
+   - LogIn with FaceId
+   - Create user/driver
+   - Create car
    - Map creation
    - Search a location with autocomplete
    - Create a route to the destination and estimates time
-   - Pick a 'driver' 
+   - Pick a 'driver' (specific ride)
    - Payment process (no API for payment yet)
-b. Specify what are your BQs for this sprint.
-
+b. Specify what are your BQs accumulative.
+   - Type 1: How much time does the app’s payment take to be displayed and in what distribution of
+operative system?
+   - Type 1: How many rides are being offered per hour during peak times? (7:00am to 9:00am & 3:00pm
+to 5:00pm)
+   - Type 2: How many features after logging does the driver profile use before they reach to finally to
+“create a trip” feature?
+   - Type 3: Would you rather have more payment options available? What are they?
+   - Type 3: What is the frequency of use of each available payment option in a week and month?
+   - Type 4: How many times does a user use the app to travel to the university?
 
 c. Specify what is your eventual connectivity strategy(ies).
-   - Swift: Scenario 3
-   - Swift: Scenario 4
-   - Swift: Scenario 5
+   - Network falling back to cache: Profile information
+   - Cached on network response: When creating a car, if there is no connection, some generic icons will be shown as car image. When the connection is back, the image gets loaded to local storage after the connection to internet.
+   - Cached on network response: When a user is created it is saved on cache after network.
+   - Network only: When creating a user or any object. When using any map functionality.
+   - Generic callback: Most functionalities when something goes wrong, usually more for map features.
 
 d. Specify what is your local storage strategy(ies).
-   - Swift: None
+   - Store images for the cars that a driver has created
 
 e. Specify what is your multi-threading strategy(ies).
    - Threads for consulting firebase documents
 
 f. Specify what is your caching strategy(ies).
-   - Swift: Cache aka User defaults for scenario 5
+   - Permanent cache for profile information
+   - Cache for creating a car forms
 
 #### Ethics [max 46 points] – See syllabus for instructions and more information in the competences sheet. [Deadline is the same as the deliverable NOT the co- evaluation
 
