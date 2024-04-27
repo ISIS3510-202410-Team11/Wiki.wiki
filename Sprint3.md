@@ -51,6 +51,7 @@ you already had in Sprint 2).
    - Sing Up
    - Search for trip (using a map, gps, and latitud longitud to street name API)
    - Profile of the user
+
 b. Specify what are your BQs for this sprint.
 
 c. Specify what is your eventual connectivity strategy(ies).
@@ -61,6 +62,7 @@ d. Specify what is your local storage strategy(ies).
 e. Specify what is your multi-threading strategy(ies).
    - Coroutines with the http consultations of translation of latitud longitud to street names
    - Coroutines to check connectivity.
+
 f. Specify what is your caching strategy(ies).
 
 Swift Group
@@ -76,6 +78,7 @@ you already had in Sprint 2).
    - Create a route to the destination and estimates time
    - Pick a 'driver' (specific ride)
    - Payment process (no API for payment yet)
+
 b. Specify what are your BQs accumulative.
    - Type 1: How much time does the app’s payment take to be displayed and in what distribution of
 operative system?
