@@ -10,3 +10,7 @@
 - Specify what is your local storage strategy(ies).
 - Specify what is your multi-threading strategy(ies).
 - Specify what is your caching strategy(ies).
+
+### 5. Ethical component.
+
+[Sprint4EthicalComponent](https://www.canva.com/design/DAGGF-Lo2Ks/LStcvaKAm2j5dMINO-IvTg/watch?utm_content=DAGGF-Lo2Ks&utm_campaign=designshare&utm_medium=link&utm_source=editor)
