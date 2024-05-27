@@ -73,6 +73,7 @@ In this case, we are in a different view. This view does a higer number of readi
 
 * Define the map region just when showing the map (less memory usage and less secondary tasks for main thread)
 * Use the fetching in the profile view with asyn/await functions in order to optimize time
+* Check if it is possible to remove NavigationLinks but keep just some NavigationStacks for login/registration/signup views
 
 #### **Kotlin: Before Micro optimizations**
 
