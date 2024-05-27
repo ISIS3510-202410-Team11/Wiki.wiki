@@ -22,6 +22,7 @@ A large part of the consumption is due to code and graphics.
 CPU usage is low, actually around 6%, and at worst, 16%
 
 **Overdrawing and GPU rendering**
+
 <img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/72961adb-24f9-4536-93ca-24c28fc121cc" alt="WhatsApp Image 2024-05-26 at 21 57 07" width="300"/>
 <img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/53993021-bdf5-44d5-a04c-397511e64cab" alt="WhatsApp Image 2024-05-26 at 21 57 11" width="300"/>
 
