@@ -4,20 +4,20 @@
 
 ### Listed Features
 
-* LogIn/SignUp
-* LogIn with FaceId
-* Create user/driver
-* Create car
-* Create trip
-* Map creation
-* Search a location with autocomplete
-* Create a route to the destination and estimates time
-* Pick a driver from specific ride
-* Payment process (no API for payment yet)
-* Create a shared bike trip
-* Get historical trips
-* Get historical bike shared trips
-* Create PQR
+* LogIn/SignUp: It is essential for creating and managing user accounts.
+* LogIn with FaceId: Provides additional comfort and security.
+* Create user/driver: Essential to differentiate between users looking for trips and drivers offering services.
+* Create car: Required for drivers to register their vehicles.
+* Create trip: It is the core functionality of the application.
+* Map creation: It provides the basis for all navigation functionalities.
+* Search a location with autocomplete: Improves the user experience by making it easier to search for destinations.
+* Create a route to the destination and estimates time: Crucial for travel planning.
+* Pick a driver from specific ride: Provides flexibility and options to users.
+* Payment process (no API for payment yet): Fundamental for the monetization of the service.
+* Create a shared bike trip: Promotes sustainability and adds a transportation option.
+* Get historical trips: Allows users to review their previous trips.
+* Get historical bike shared trips: Similar to previous trip review, bike specific.
+* Create PQR: Provides a channel for customer service.
 
 ### Implemented Business Questions
 
