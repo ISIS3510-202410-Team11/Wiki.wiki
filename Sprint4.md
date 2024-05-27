@@ -54,6 +54,12 @@ Schedules
 
 ### 2. [Max 40 points] Design, implement and justify micro-optimization strategies within the app. For this you have to first evaluate the performance using the profiling tool before the micro-optimization implementation, then implement the optimization, finally use the profiling tool again to test the modified features. (This is evaluated in the Wiki)
 
+#### **Swift: Before Micro optimizations**
+<img width="2560" alt="UIHierarchyMap" src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/66105423/fe05a02f-e997-4a05-af45-023393f91582">
+
+<img width="2560" alt="UIHierarchyProfile" src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/66105423/a569d690-19d0-42cd-bea7-6356924080fc">
+
+
 #### **Kotlin: Before Micro optimizations**
 
 ##### **Memory use**
