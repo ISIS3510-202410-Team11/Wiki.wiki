@@ -1,5 +1,57 @@
 ### 1. [Max 10 points] Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data. (This is evaluated in the Wiki)
 
+## Swift
+
+### Listed Features
+
+* LogIn/SignUp
+* LogIn with FaceId
+* Create user/driver
+* Create car
+* Create trip
+* Map creation
+* Search a location with autocomplete
+* Create a route to the destination and estimates time
+* Pick a driver from specific ride
+* Payment process (no API for payment yet)
+* Create a shared bike trip
+* Get historical trips
+* Get historical bike shared trips
+* Create PQR
+
+### Implemented Business Questions
+
+* Type 1: How much time does the app’s payment take to be displayed and in what distribution of operative system?
+* Type 1: How many rides are being offered per hour during peak times? (7:00am to 9:00am & 3:00pm to 5:00pm)
+* Type 2: How many features after logging does the driver profile use before they reach to finally to “create a trip” feature?
+* Type 3: Would you rather have more payment options available? What are they?
+* Type 3: What is the frequency of use of each available payment option in a week and month?
+* Type 4: How many times does a user use the app to travel to the university?
+
+### New Business Questions (they could as BQ to analyze)
+
+* Type2: What are the most common complaints or issues reported by users during their ride?
+* Type2: How satisfied are users with the booking process for shared rides? Which are the most common problems reported by each type of user (driver and passenger)?
+* Type4: Is the app being used as constantly as before (measure in weeks, months, semester)?
+
+### Proposed Revenue Model
+
+
+
+### Collected Data (possible metrics)
+
+Users
+* User Active per day
+* User growth rate per semester/month
+* User per trips
+
+Places
+* Most Common destinations from the university
+
+Schedules
+* Time frames with more student traffic
+
+
 ### 2. [Max 40 points] Design, implement and justify micro-optimization strategies within the app. For this you have to first evaluate the performance using the profiling tool before the micro-optimization implementation, then implement the optimization, finally use the profiling tool again to test the modified features. (This is evaluated in the Wiki)
 
 #### **Kotlin: Before Micro optimizations**
@@ -64,6 +116,34 @@ Based on the above, the following strategies will be followed:
 - Specify what is your local storage strategy(ies).
 - Specify what is your multi-threading strategy(ies).
 - Specify what is your caching strategy(ies).
+
+## Swift
+
+### Eventual Connectivity Strategy(ies)
+
+* Network falling back to cache: Historical trips information is displayed from cache when there is no connection. This is because the information is easy to store as it is plain text and, the profile a main view, so it is important to keep it shown, even though, it is not the most recent version when network connection fails.
+* Cached on network response: When showing the historical views, if there is no connection, some generic icons will be shown as vehicle image. When the connection is back, the image gets loaded to local storage after the connection to internet. The idea is to show icons while the vehicles images are downloaded and shown in the UI.
+* Generic callback: When creating a PQR, if there's is no connection, the request won´t be created so a message will be displayed instead.
+
+### Local Storage
+
+Icons local storage of the vehicles that can provide a service. The new implementation will be done in the Activity app section, which means, the historic trips of an user.
+
+### Multi-threading strategy
+
+All new views that require fetching, will use async/await functions. The fetch will be done as a thread while the publishing process will be done on the main thread.
+
+### Caching strategy
+
+The historical trips view will be using cache. When there´s a loss in connectivity, just the last 3 trips done by the user will be shown. Which means, the 3 most recent trips will be saved on cache.
+
+### New Business Questions
+
+* Type2: What are the most common complaints or issues reported by users during their ride?
+* Type2: How satisfied are users with the booking process for shared rides? Which are the most
+common problems reported by each type of user (driver and passenger)?
+* Type4: Is the app being used as constantly as before (measure in weeks, months, semester)?
+
 
 ### 5. Ethical component.
 
