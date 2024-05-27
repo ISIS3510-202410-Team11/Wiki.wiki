@@ -67,4 +67,6 @@ Based on the above, the following strategies will be followed:
 
 ### 5. Ethical component.
 
-[Sprint4EthicalComponent](https://www.canva.com/design/DAGGF-Lo2Ks/LStcvaKAm2j5dMINO-IvTg/watch?utm_content=DAGGF-Lo2Ks&utm_campaign=designshare&utm_medium=link&utm_source=editor)
+[Sprint4EthicalComponent](https://www.canva.com/design/DAGGF-Lo2Ks/LStcva
+[SPRINT4_Ethical component_video.zip](https://github.com/ISIS3510-202410-Team11/Wiki/files/15451687/SPRINT4_Ethical.component_video.zip)
+KAm2j5dMINO-IvTg/watch?utm_content=DAGGF-Lo2Ks&utm_campaign=designshare&utm_medium=link&utm_source=editor)
