@@ -36,6 +36,8 @@ These questions analyze various aspects of ride-sharing app usage and performanc
 * Type2: How satisfied are users with the booking process for shared rides? Which are the most common problems reported by each type of user (driver and passenger)?
 * Type4: Is the app being used as constantly as before (measure in weeks, months, semester)?
 
+These questions explore the most common complaints or problems reported by users during their trips are analyzed, and user satisfaction with the ride-sharing reservation process is measured, identifying the most frequent problems for both drivers and passengers. In addition, it is evaluated whether the application continues to be used with the same frequency over time, considering weekly, monthly and semi-annual periods. These analyzes seek to identify areas of improvement in the service and evaluate consistency in the use of the application to ensure a positive and sustained user experience.
+
 ### Proposed Revenue Model
 
 RideShare, operates on a commission-based revenue model, wherein we retain an 11% fee from each transaction facilitated through the platform. This means that when users utilize our app to find ride partners and share costs, we retain a percentage of the total fare as our revenue. This approach allows us to generate income in proportion to the number of successful transactions facilitated through our platform, while providing a valuable service of connecting individuals for shared rides.
