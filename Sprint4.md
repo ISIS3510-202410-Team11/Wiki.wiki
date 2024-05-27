@@ -255,4 +255,6 @@ caching strategy to search trips.
 
 - [SPRINT4_Ethical component_video.zip](https://github.com/ISIS3510-202410-Team11/Wiki/files/15451687/SPRINT4_Ethical.component_video.zip)
 
-
+### 6. Kan ban
+[Kotlin](https://github.com/orgs/ISIS3510-202410-Team11/projects/3)
+[Swift](https://github.com/orgs/ISIS3510-202410-Team11/projects/1)
