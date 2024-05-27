@@ -58,17 +58,18 @@ Schedules
 <img width="2560" alt="UIHierarchyMap" src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/66105423/fe05a02f-e997-4a05-af45-023393f91582">
 
 
-
+We can see in the left corner the concept of a ZStack. The zstack is a stack in the 'z' axis. This stack manages the views in the proper way so it does not overdraw. This way of managing view is the right one. Also, we can see that the reading is in average 63,0 MB, this increase is because the map requires network always as it is always fetching information to keep drawing. That's why the memory consumption increased from 263 to 271 MB. Finally, in the center we can also see there are more writing (red) operations than reading (blue), this happends because the map is always drawing and constantly getting user's location when updated.
 
 
 <img width="2560" alt="UIHierarchyProfile" src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/66105423/a569d690-19d0-42cd-bea7-6356924080fc">
 
 
+In this case, we are in a different view. This view does a higer number of reading operations (blue) compared to map view. The reason behind it is that is a view just to show some information and it has storage and catching strategies, so that, that specific view is always reading other places. When there is network, it reads from there, when not, it reads from cache and local storage. Besides that, the usage comparison is very similar between both views, which means the amount of processes done in both views is similar.
 
+### Posible Micro-optimizations
 
-
-
-
+* Define the map region just when showing the map (less memory usage and less secondary tasks for main thread)
+* Use the fetching in the profile view with asyn/await functions in order to optimize time
 
 #### **Kotlin: Before Micro optimizations**
 
