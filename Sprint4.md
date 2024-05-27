@@ -202,6 +202,46 @@ We have improvements, we can see improvements with the rendering and overdrawing
 common problems reported by each type of user (driver and passenger)?
 * Type4: Is the app being used as constantly as before (measure in weeks, months, semester)?
 
+### **Kotlin**
+
+
+Android kotlin Group
+a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2).
+
+Show most popular destinations.
+Sign Up
+Log In
+Create Vehicle ( the use of camera as sensor)
+Add location
+Search for Trip (using a map, gps, and latitud longitud to street name API)
+Show trips available.
+Show historical trips.
+b. Specify what are your BQs for this sprint.
+
+BQ type 2: How many clicks it takes to create a trip.
+c. Specify what is your eventual connectivity strategy(ies).
+
+Eventual Connectivity scenario 9: The form of the vehicle created is send after connectivity is recovered.
+Eventual Connectivity scenario 8: The user is filling the form and the network connection is gone, acceptable values for color and mark in the the vehicle form are stored in the cache waiting for network connection to be updated.
+Eventual connectivity scenario 2: When connectivity is recovered sign up form is send.
+Eventual connectivity scenario 6 and 7: After losing connection saved trip are shown and it is updated after recovering connection
+d. Specify what is your local storage strategy(ies).
+
+Save photos of the vehicle form.
+Eventual connectivity scenario 6 and 7: In shared preferences the top 5 most popular locations are saved in shared preferences.
+Eventual connectivity : In shared preferences name, email and password are saved so that if the app is closed this information is recover in shared preferences.
+
+e. Specify what is your multi-threading strategy(ies).
+
+Coroutines with the http consultations of translation of latitud longitud to street names.
+Coroutines to check connectivity.
+Coroutines when saving in sharedpreferences popular locations.
+coroutines to access shared preferences.
+
+f. Specify what is your caching strategy(ies).
+
+caching strategy in the vehicle form, the color and mark optional values are stored in the cache, if the network comes back then they are updated.
+Sprint 3: caching strategy to search trips.
 
 ### 5. Ethical component.
 
