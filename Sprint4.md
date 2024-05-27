@@ -1,5 +1,13 @@
 ### 1. [Max 10 points] Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data. (This is evaluated in the Wiki)
 
+The application offers a comprehensive, secure, and user-friendly platform for both users and drivers. It improves daily traveling experiences to the university through advanced navigation features, ensures flexible and sustainable transportation options, and provides detailed historical data for user convenience. The integration of customer service mechanisms and robust business analytics further strengthens the application's value, making it a reliable and insightful tool for all stakeholders with a analitica pipeline.
+
+
+
+
+
+
+
 ### **Swift**
 
 ### Listed Features
@@ -131,7 +139,32 @@ Based on the above, the following strategies will be followed:
 
 #### **Kotlin: After Microoptimizations**
 
+**Memory Management**
 
+<img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/8e424aa5-8f3f-4a2a-b187-cbd416c07379" width="800"/>
+As we can see in the picture most of the memory is related to code there is a decrease in the use of memory for graphics however it is still high for code.
+
+
+**CPU usage**
+
+<img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/338528a7-fc82-497d-b5cd-390b20df5f69 " width="800"/>
+
+The consumption of CPU has gone lower 8% almost.
+ 
+**Overdrawing**
+
+
+<img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/f8d206da-4ca9-4bca-84e1-d6e980973fb3 " width="300"/>
+<img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/a67ee6f5-90b4-4ee8-8905-1ea31f542305" width="300"/>
+
+
+<img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/048a1938-db10-42ee-a9b2-d1f4d0cdc5cb " width="300"/>
+<img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/c4024208-d23f-4d34-b513-3d78fc5e8687" width="300"/>
+
+<img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/bcbf7b6a-13a0-4f61-a371-bf0252af805c" width="300"/>
+<img src="https://github.com/ISIS3510-202410-Team11/Wiki/assets/78177442/b3e91e10-f8c8-476b-87a7-8c71fb6a4290" width="300"/>
+
+We have improvements, we can see improvements with the rendering and overdrawing. 
 
 ### 3. List all the functionalities and design details that you implemented for this sprint, in the WIKI. If you do not do this, you are not enabled to present the oral exam and you are going to score 0 in the deliverable and Oral Exam. This includes:
 - List all the features that you will deliver in this sprint (including those that you already had in Sprint 2, You should differentiate which functionalities correspond to Sprint2 , which to sprint 3 and which to sprint 4).
