@@ -1,6 +1,6 @@
 ### 1. [Max 10 points] Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data. (This is evaluated in the Wiki)
 
-## Swift
+### **Swift**
 
 ### Listed Features
 
@@ -133,7 +133,7 @@ Based on the above, the following strategies will be followed:
 - Specify what is your multi-threading strategy(ies).
 - Specify what is your caching strategy(ies).
 
-## Swift
+### **Swift**
 
 ### Eventual Connectivity Strategy(ies)
 
