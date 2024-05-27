@@ -36,20 +36,23 @@
 
 ### Proposed Revenue Model
 
-
+RideShare, operates on a commission-based revenue model, wherein we retain an 11% fee from each transaction facilitated through the platform. This means that when users utilize our app to find ride partners and share costs, we retain a percentage of the total fare as our revenue. This approach allows us to generate income in proportion to the number of successful transactions facilitated through our platform, while providing a valuable service of connecting individuals for shared rides.
 
 ### Collected Data (possible metrics)
 
 Users
-* User Active per day
+* Users Active per day
 * User growth rate per semester/month
-* User per trips
+* Users per trips
 
 Places
 * Most Common destinations from the university
+* Less Common destinations from the university
 
 Schedules
 * Time frames with more student traffic
+* Less active times
+* Time frames with more created rides
 
 
 ### 2. [Max 40 points] Design, implement and justify micro-optimization strategies within the app. For this you have to first evaluate the performance using the profiling tool before the micro-optimization implementation, then implement the optimization, finally use the profiling tool again to test the modified features. (This is evaluated in the Wiki)
