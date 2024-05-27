@@ -28,7 +28,9 @@
 * Type 3: What is the frequency of use of each available payment option in a week and month?
 * Type 4: How many times does a user use the app to travel to the university?
 
-### New Business Questions (they could as BQ to analyze)
+These questions analyze various aspects of ride-sharing app usage and performance. The time it takes to process payment and how it varies by operating system, the number of trips offered during peak hours, and how many features a driver uses before creating a trip are investigated. User preferences regarding the availability of more payment options and the frequency of use of each current option are also evaluated. Finally, it is analyzed how many times users use the application to travel to university. These analyzes seek to improve efficiency, the user experience and adapt the service to their specific needs.
+
+### New Business Questions for this sprint (they could as BQ to analyze)
 
 * Type2: What are the most common complaints or issues reported by users during their ride?
 * Type2: How satisfied are users with the booking process for shared rides? Which are the most common problems reported by each type of user (driver and passenger)?
