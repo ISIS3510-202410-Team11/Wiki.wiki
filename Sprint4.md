@@ -152,15 +152,15 @@ Based on the above, the following strategies will be followed:
 
 ### Local Storage
 
-Icons local storage of the vehicles that can provide a service. The new implementation will be done in the Activity app section, which means, the historic trips of an user.
+* Icons local storage of the vehicles that can provide a service. The new implementation will be done in the Activity app section, which means, the historic trips of an user.
 
 ### Multi-threading strategy
 
-All new views that require fetching, will use async/await functions. The fetch will be done as a thread while the publishing process will be done on the main thread.
+* All new views that require fetching, will use async/await functions. The fetch will be done as a thread while the publishing process will be done on the main thread.
 
 ### Caching strategy
 
-The historical trips view will be using cache. When there´s a loss in connectivity, just the last 3 trips done by the user will be shown. Which means, the 3 most recent trips will be saved on cache.
+* The historical trips view will be using cache. When there´s a loss in connectivity, just the last 3 trips done by the user will be shown. Which means, the 3 most recent trips will be saved on cache.
 
 ### New Business Questions
 
